@@ -25,8 +25,8 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Audit Python dependencies
         run: pip-audit -r requirements.txt
-      - name: Build and validate clean-core preview
-        run: python scripts/build_clean_core.py && python scripts/validate_release.py release-staging/empowered-edge-0.1.0-prelicense-core.zip
+      - name: Build and validate clean-core source release
+        run: python scripts/build_clean_core.py && python scripts/validate_release.py dist/empowered-edge-0.1.0-source.zip
       - name: Basic secret-path check
         run: |
           if git ls-files | grep -E '(^|/)(data|uploads|Backups)/|(^|/)(config\.json|\.env|session\.key|edge\.sqlite3)$'; then

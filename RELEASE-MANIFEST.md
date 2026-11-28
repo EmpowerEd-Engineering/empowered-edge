@@ -2,8 +2,8 @@
 EmpowerEd Edge 0.1.0 — portable source distribution.
 
 - edge/: Flask application, local SQLite/search, tutor/status providers, maintenance.
-- templates/: server-rendered HTML; static/: local CSS, vanilla JavaScript, supplied PNG branding, and Manrope TTF with OFL license.
-- content/: seven original CC0 sample lessons with provenance.
+- templates/: server-rendered HTML; static/: local CSS, vanilla JavaScript, and Manrope TTF with OFL license.
+- content/: seven original CC BY-NC-SA 4.0 lesson samples with provenance.
 - locales/: English JSON catalog; no other translation included.
 - OPEN-AND-EDIT.md and double-click CMD launch/setup helpers: local user guide.
 - manage.py, start-windows.ps1, start-pi.sh: local management and startup.
@@ -18,4 +18,4 @@ EmpowerEd Edge 0.1.0 — portable source distribution.
 
 Excluded: virtual environments, wheels, caches, session keys, passwords/hashes, config.json, SQLite databases, uploaded private content, logs, backups, and learner data. Each new installation initializes its own data and administrator credential. Install architecture-compatible dependencies on the destination.
 
-Original sample text is dedicated under CC0-1.0. Source and license metadata is retained for every library item. Third-party uploads require appropriate permission and accurate source/license entries. Dependency licenses remain with their packages; no dependency code is bundled.
+Original sample text is CC BY-NC-SA 4.0. Source and license metadata is retained for every library item. Third-party uploads require appropriate permission and accurate source/license entries. Dependency licenses remain with their packages; no dependency code is bundled.

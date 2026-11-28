@@ -1,4 +1,4 @@
-# Third-party notices and attribution register — preparation draft
+# Third-party notices and attribution register
 
 This file records known third-party components. It does not relicense them. Every distributed content pack must retain its item-specific notice and full license text when required.
 
@@ -16,7 +16,7 @@ This file records known third-party components. It does not relicense them. Ever
 | waitress | 3.0.2 | ZPL-2.1 |
 | colorama (Windows only) | 0.4.6 | BSD-style |
 
-Dependencies are installed from `requirements.txt`, not bundled as copied source. A released build must preserve their license notices and generate a fresh SBOM from the locked environment.
+Dependencies are installed from `requirements.txt`, not bundled as copied source. The release SBOM is in `sbom/`; downstream distributors must preserve applicable dependency notices and regenerate an SBOM for their built environment.
 
 ## Fonts and documentation
 
@@ -30,4 +30,4 @@ Dependencies are installed from `requirements.txt`, not bundled as copied source
 - OpenStax adaptations/catalog references: CC BY-NC-SA 4.0. Retain attribution, noncommercial and ShareAlike terms.
 - Global Digital Library `Add to 5`: catalog metadata record alone does not establish rights for the questions/activity; the material is quarantined from any proposed public package pending verification.
 
-See `content-packs/registry.json` for checksums, verification state, and distribution decisions.
+This public clean-core release excludes simulations, video/caption media, source packs, and illustration-library assets whose distribution status is separately licensed, restricted, or unresolved. See `content-packs/registry.json` for checksums, verification state, and distribution decisions.

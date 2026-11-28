@@ -1,9 +1,7 @@
-"""Build a clean-core, *non-distributable* source-release preview.
+"""Build the public clean-core source release.
 
 This script deliberately excludes private data, trademarks/branding, bundled
-third-party media, simulations, and unresolved educational content. It does
-not grant a license and must not be used to publish a release until the owner
-has approved licensing and ownership records.
+third-party media, simulations, and unresolved educational content.
 """
 
 from __future__ import annotations
@@ -18,7 +16,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parent.parent
 VERSION = "0.1.0"
 ALLOWED_DIRECTORIES = {
-    ".github", "content-packs", "content", "deployment", "docs", "edge", "hardware",
+    ".github", ".reuse", "LICENSES", "content-packs", "content", "deployment", "docs", "edge", "hardware",
     "locales", "sbom", "scripts", "static", "templates", "tests",
 }
 ALLOWED_ROOT_FILES = {
@@ -26,7 +24,8 @@ ALLOWED_ROOT_FILES = {
     "CHANGELOG.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "CONTENT-PACKS.md",
     "COPYRIGHT.md", "FOLDER-GUIDE.md", "GOVERNANCE.md", "ILLUSTRATION-STYLE.md",
     "OPEN-AND-EDIT.md", "PRIVACY.md", "README.md", "RELEASE-MANIFEST.md",
-    "ROADMAP.md", "SECURITY.md", "THIRD_PARTY_NOTICES.md", "TRADEMARKS.md",
+    "ROADMAP.md", "SECURITY.md", "THIRD_PARTY_NOTICES.md", "TRADEMARKS.md", "CITATION.cff",
+    "LICENSE",
     "VERIFICATION.md", "config.example.json", "manage.py", "release.py",
     "requirements.txt", "start-pi.sh", "start-windows.ps1",
     "Launch EmpowerEd Edge.cmd", "Set Up Teacher Password.cmd",
@@ -36,11 +35,10 @@ EXCLUDED_PREFIXES = {
     Path("content/simulations"),
 }
 EXCLUDED_FILES = {
-    Path("content/open-content-pack.json"), Path("content/python-introduction.txt"),
-    Path("content/python-license.txt"), Path("content/python-manifest.json"),
-    Path("content/source-pack.json"), Path("content/SOURCE-PACK-LICENSES.md"),
+    Path("content/open-content-pack.json"), Path("content/source-pack.json"),
+    Path("content/SOURCE-PACK-LICENSES.md"),
 }
-ALLOWED_SUFFIXES = {".css", ".csv", ".html", ".js", ".json", ".md", ".py", ".service", ".sh", ".toml", ".txt", ".yml", ".yaml"}
+ALLOWED_SUFFIXES = {".css", ".csv", ".html", ".js", ".json", ".md", ".py", ".service", ".sh", ".toml", ".ttf", ".txt", ".yml", ".yaml"}
 
 
 def allowed(path: Path) -> bool:
@@ -64,23 +62,23 @@ def collect() -> list[Path]:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build a local clean-core release preview.")
-    parser.add_argument("--output", type=Path, default=ROOT / "release-staging" / f"empowered-edge-{VERSION}-prelicense-core.zip")
+    parser = argparse.ArgumentParser(description="Build the public clean-core source release.")
+    parser.add_argument("--output", type=Path, default=ROOT / "dist" / f"empowered-edge-{VERSION}-source.zip")
     args = parser.parse_args()
     destination = args.output if args.output.is_absolute() else ROOT / args.output
     destination.parent.mkdir(parents=True, exist_ok=True)
     files = collect()
     manifest = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
-    preview_notice = (
-        "EmpowerEd Edge clean-core release preview\n\n"
-        "NOT FOR PUBLIC DISTRIBUTION. No governing software license has been granted. "
-        "This preview excludes private data, branding, third-party/restricted content, "
-        "and proposed license text pending ownership and authorization.\n"
+    release_notice = (
+        "EmpowerEd Edge clean-core public source release, v0.1.0\n\n"
+        "Core software is licensed AGPL-3.0-only. This archive excludes private data, branding, "
+        "third-party/restricted content, and rights-uncertain material. See LICENSE, COPYRIGHT.md, "
+        "THIRD_PARTY_NOTICES.md, and CONTENT-PACKS.md.\n"
     )
     with zipfile.ZipFile(destination, "w", zipfile.ZIP_DEFLATED) as archive:
         for source in files:
             archive.write(source, "EmpowerEd Edge/" + source.relative_to(ROOT).as_posix())
-        archive.writestr("EmpowerEd Edge/RELEASE-PREVIEW.md", preview_notice)
+        archive.writestr("EmpowerEd Edge/RELEASE-PREVIEW.md", release_notice)
         archive.writestr("EmpowerEd Edge/SHA256SUMS.json", json.dumps(manifest, indent=2, sort_keys=True) + "\n")
     print(destination)
     print(f"Included {len(files)} files; excluded content is documented in CONTENT-PACKS.md.")

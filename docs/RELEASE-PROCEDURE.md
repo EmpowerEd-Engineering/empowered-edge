@@ -1,27 +1,25 @@
-# Proposed release procedure
+# Release procedure
 
-Status: internal preparation only. Do not publish until the public release checklist is approved.
+Status: v0.1.0 public-source release procedure.
 
-## Build a clean-core preview
+## Build a clean-core source archive
 
 ```powershell
 .\.venv\Scripts\python.exe .\scripts\build_clean_core.py
 ```
 
-The resulting `release-staging/empowered-edge-0.1.0-prelicense-core.zip` is intentionally not a public release. It excludes data, credentials, backups, branding, restricted media, simulations, and the proposed license text.
+The resulting `dist/empowered-edge-0.1.0-source.zip` is a public source archive. It includes the active license and excludes data, credentials, backups, branding assets, restricted media, simulations, and rights-uncertain content.
 
 ## Verify locally
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\scripts\validate_release.py .\release-staging\empowered-edge-0.1.0-prelicense-core.zip
+.\.venv\Scripts\python.exe .\scripts\validate_release.py .\dist\empowered-edge-0.1.0-source.zip
 ```
 
-## Authorized-public-release steps, later
+## Release controls
 
-1. Complete ownership and contributor review.
-2. Move the approved AGPL text into `LICENSE` at the public repository root.
-3. Add SPDX headers/REUSE declarations for verified first-party files.
-4. Regenerate SBOM and third-party notices from the exact locked dependency environment.
-5. Build, install, and test the release independently on Windows and Raspberry Pi.
-6. Commit meaningful history, tag the version, publish approved release notes and hashes, then update the website with real URLs.
+1. Preserve the `LICENSE`, `LICENSES/`, `COPYRIGHT.md`, content registry, and third-party notices in every public source distribution.
+2. Regenerate the SBOM and dependency-audit evidence when changing the locked environment.
+3. Test a fresh install on each supported operating system before claiming support for that operating system.
+4. Tag the version, publish release notes and archive hashes, then update public links only after the release is visible.

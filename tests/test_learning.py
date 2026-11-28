@@ -89,19 +89,12 @@ class LearningTests(unittest.TestCase):
                     self.assertEqual(self.first.get('/path/'+p['id']+'/'+l['id']).status_code,200)
             self.assertEqual(self.first.get('/collections').status_code,200)
 
-    def test_simulation_isolation_and_local_media(self):
-        sim=self.first.get('/simulation/fractions-sim')
-        self.assertEqual(sim.status_code,200)
-        self.assertIn("sandbox allow-scripts",sim.headers['Content-Security-Policy'])
-        self.assertIn("connect-src 'none'",sim.headers['Content-Security-Policy'])
-        sim.close()
+    def test_clean_core_excludes_optional_media(self):
+        self.assertEqual(self.first.get('/simulation/fractions-sim').status_code,404)
         self.assertNotIn("unsafe-inline",self.first.get('/student').headers['Content-Security-Policy'])
-        self.assertEqual(self.first.get('/simulation/missing').status_code,404)
-        media=self.first.get('/static/learning-media/fractions-video.mp4',headers={'Range':'bytes=0-99'})
-        self.assertEqual(media.status_code,206)
-        media.close()
+        self.assertEqual(self.first.get('/static/learning-media/fractions-video.mp4',headers={'Range':'bytes=0-99'}).status_code,404)
 
     def test_gdl_question_import(self):
         p=next(p for p in paths() if p['id']=='early-math')
         self.assertEqual(len(p['lessons'][1]['checks']),7)
-        self.assertEqual(self.first.get('/collection/gdl-add').status_code,200)
+        self.assertEqual(self.first.get('/collection/gdl-add').status_code,404)

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use or discuss EmpowerEd Edge, please cite the associated research record and the specific authorized software release."
+title: "EmpowerEd Edge"
+version: "0.1.0"
+date-released: 2026-11-28
+type: software
+authors:
+  - name: "Gabriel Robertson"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24622709"
+    description: "Existing EmpowerEd research collection DOI; not yet a software-release DOI."
+license: "AGPL-3.0-only"
+abstract: "Offline-capable local learning environment for shared devices and local networks. This record identifies the public v0.1.0 software release; the listed DOI is an associated research collection, not a software-release DOI."

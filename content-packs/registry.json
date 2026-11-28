@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1-draft",
   "generated_on": "2026-11-28",
-  "notice": "Preparation inventory only. No entry grants rights, replaces a source license, or authorizes public distribution.",
+  "notice": "Release inventory. Entries retain their own license and attribution terms; this registry does not replace any source license.",
   "items": [
     {
       "id": "phet-fractions-intro-1.0.30",
@@ -130,13 +130,13 @@
       "source_url": null,
       "version": "repository current",
       "local_path": "content/samples.json",
-      "license": "CC0-1.0 labels are present in the file; public release activation remains pending",
-      "required_attribution": "None under CC0 if the dedication is authorized.",
+      "license": "CC BY-NC-SA 4.0",
+      "required_attribution": "Credit Gabriel Robertson / EmpowerEd; preserve CC BY-NC-SA 4.0 terms.",
       "modification_history": "Original sample text.",
-      "redistribution_permissions": "Eligible after final public-release approval.",
+      "redistribution_permissions": "Included in the public v0.1.0 clean-core release under CC BY-NC-SA 4.0.",
       "sha256": "8b009f347da5dfde902febc88afd1a19de70d3d17d7a8dc8e3aefed8fc3c9d28",
-      "verification_status": "owner-confirmed-license-activation-pending",
-      "distribution_class": "core-sample-pending"
+      "verification_status": "owner-confirmed-released",
+      "distribution_class": "core-sample"
     },
     {
       "id": "openstax-algebra-and-trigonometry-2e-catalog",

@@ -6,7 +6,7 @@ The public software core is designed to be installed and tested without bundled 
 
 | Class | Distribution status | Examples |
 | --- | --- | --- |
-| Core samples | Eligible after original-authorship confirmation | Original CC0 sample library records |
+| Core samples | Included with their stated original-content license | Original EmpowerEd lesson samples |
 | Separately licensed | May be offered only with complete notice/permission | Manrope, Python reference, verified CC content |
 | Restricted | Never part of an AGPL software grant | CC BY-NC / CC BY-NC-SA media and simulations |
 | Quarantined | Not publicly distributed until rights are verified | Global Digital Library activity/questions |

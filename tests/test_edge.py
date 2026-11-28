@@ -280,13 +280,14 @@ class EdgeTests(unittest.TestCase):
         with closing(connect(target/'edge.sqlite3')) as db:
             self.assertEqual(db.execute('SELECT count(*) FROM resources').fetchone()[0],8)
 
-    def test_brand_assets_and_supported_file_delivery(self):
-        for name in ['brand/logo-transparent.png','brand/logo.png','brand/banner.png','fonts/Manrope-Variable.ttf']:
+    def test_clean_core_assets_and_supported_file_delivery(self):
+        for name in ['fonts/Manrope-Variable.ttf']:
             response = self.client.get('/static/'+name)
             self.assertEqual(response.status_code,200)
             self.assertGreater(len(response.data),1000)
             response.close()
         self.assertIn(b'brand-logo',self.client.get('/').data)
+        self.assertEqual(self.client.get('/static/brand/logo-transparent.png').status_code,404)
         self.login()
         for name,content,media in [('sample.pdf',b'%PDF-1.4\nTest fixture','application/pdf'),('sample.mp3',b'ID3\x04\x00\x00'+b'\x00'*20,'audio/mpeg'),('sample.mp4',b'\x00\x00\x00\x18ftypisom'+b'\x00'*20,'video/mp4')]:
             fields = self.fields()

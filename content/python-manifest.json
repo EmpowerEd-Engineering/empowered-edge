@@ -1,0 +1,12 @@
+{
+  "introduction": {
+    "source_sha256": "85ee3680034c450b1dda84a8e40f1323c2f118418cb644835d0f91aa3c179429",
+    "offline_sha256": "66835a90534c94a2c38b218f71f7854917a0c19fe713a8c9ec51ca088a0cf174",
+    "bytes": 18081
+  },
+  "license": {
+    "source_sha256": "c28b02b09136190dbcb8d3803aff2760934aed02222e385abc57f83c1fec10c6",
+    "offline_sha256": "5213977c5af5b471cbd2f3a3a6e7680d2e19f7b1aba831d472ea871380376e96",
+    "bytes": 56422
+  }
+}

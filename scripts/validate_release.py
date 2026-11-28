@@ -1,4 +1,4 @@
-"""Validate that a clean-core preview has no obvious private or restricted paths."""
+"""Validate that a clean-core release has no obvious private or restricted paths."""
 from __future__ import annotations
 
 import json
@@ -10,7 +10,7 @@ import zipfile
 FORBIDDEN_FRAGMENTS = (
     "/data/", "/uploads/", "/backups/", "config.json", ".env", "session.key",
     "edge.sqlite3", "/static/brand/", "/static/downloads/", "/static/learning-media/",
-    "/content/simulations/", "source-pack.json", "python-license.txt",
+    "/content/simulations/", "source-pack.json",
 )
 
 
@@ -31,10 +31,10 @@ def main(path: str) -> int:
             except json.JSONDecodeError:
                 bad.append("invalid SHA256SUMS.json")
     if bad:
-        print("Release preview validation failed:")
+        print("Release validation failed:")
         print("\n".join(f"- {item}" for item in bad))
         return 1
-    print(f"Release preview validated: {archive_path.name}")
+    print(f"Release validated: {archive_path.name}")
     return 0
 
 

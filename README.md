@@ -74,4 +74,8 @@ On Pi/Linux, substitute `.venv/bin/python`. See [VERIFICATION.md](VERIFICATION.m
 - [deployment/README.md](deployment/README.md): Windows/Pi delivery and offline installation.
 - [RELEASE-MANIFEST.md](RELEASE-MANIFEST.md): distribution contents and exclusions.
 
+## Licensing
+
+EmpowerEd Edge v0.1.0 software is licensed under the [GNU Affero General Public License v3.0 only](LICENSE). Original documentation is [CC BY 4.0](LICENSES/CC-BY-4.0.txt), and the original lesson samples in `content/samples.json` are [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt). See [COPYRIGHT.md](COPYRIGHT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [CONTENT-PACKS.md](CONTENT-PACKS.md) before redistributing optional content. EmpowerEd names and logos are not licensed by the software license.
+
 Brand blue **#2c8bf6** and logo/banner assets were supplied by the owner. Editable CSS variables live in static/style.css. The smoother Manrope variable font is bundled locally under its SIL Open Font License; see static/fonts/OFL.txt. Source: https://github.com/google/fonts/tree/main/ofl/manrope. Supporting neutral colors remain adjustable.

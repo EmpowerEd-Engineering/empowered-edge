@@ -1,0 +1,28 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: EmpowerEd Edge
+Upstream-Contact: Gabriel Robertson <contact@empowereducation.us>
+Source: https://github.com/EmpowerEd-Engineering/empowered-edge
+
+Files: edge/** templates/** tests/** deployment/** manage.py release.py start-pi.sh start-windows.ps1 scripts/** static/** locales/** config.example.json
+Copyright: 2026 Gabriel Robertson
+License: AGPL-3.0-only
+
+Files: *.md docs/** COPYRIGHT.md GOVERNANCE.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md PRIVACY.md ARCHITECTURE.md BACKUP.md OPEN-AND-EDIT.md FOLDER-GUIDE.md RELEASE-*.md ROADMAP.md THIRD_PARTY_NOTICES.md CONTENT-PACKS.md
+Copyright: 2026 Gabriel Robertson
+License: CC-BY-4.0
+
+Files: content/samples.json
+Copyright: 2026 Gabriel Robertson
+License: CC-BY-NC-SA-4.0
+
+Files: static/fonts/**
+Copyright: Manrope project contributors
+License: OFL-1.1
+
+Files: content/python-introduction.txt content/python-license.txt content/python-manifest.json
+Copyright: Python Software Foundation
+License: PSF-2.0
+
+Files: content-packs/** sbom/** CITATION.cff hardware/** LICENSE LICENSES/**
+Copyright: 2026 Gabriel Robertson
+License: CC-BY-4.0

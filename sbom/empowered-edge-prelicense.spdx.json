@@ -2,15 +2,15 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "EmpowerEd-Edge-prelicense-inventory",
-  "documentNamespace": "https://spdx.org/spdxdocs/empowered-edge-prelicense-2026-11-28",
+  "name": "EmpowerEd-Edge-v0.1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/empowered-edge-v0.1.0-2026-11-28",
   "creationInfo": {
     "created": "2026-11-28T00:00:00Z",
-    "creators": ["Tool: EmpowerEd Edge local release preparation"]
+    "creators": ["Tool: EmpowerEd Edge release process"]
   },
   "documentDescribes": ["SPDXRef-EmpowerEd-Edge-Core"],
   "packages": [
-    {"SPDXID":"SPDXRef-EmpowerEd-Edge-Core","name":"EmpowerEd Edge core","versionInfo":"0.1.0-prelicense","downloadLocation":"NOASSERTION","filesAnalyzed":false,"licenseConcluded":"NOASSERTION","licenseDeclared":"NOASSERTION","copyrightText":"NOASSERTION","comment":"Proposed AGPL-3.0-only scope pending ownership and authorization; not a published release."},
+    {"SPDXID":"SPDXRef-EmpowerEd-Edge-Core","name":"EmpowerEd Edge core","versionInfo":"0.1.0","downloadLocation":"https://github.com/EmpowerEd-Engineering/empowered-edge","filesAnalyzed":false,"licenseConcluded":"AGPL-3.0-only","licenseDeclared":"AGPL-3.0-only","copyrightText":"Copyright © 2026 Gabriel Robertson","comment":"Public clean-core source release. Separately licensed documentation, educational content, fonts, and Python reference retain their own notices."},
     {"SPDXID":"SPDXRef-Flask","name":"Flask","versionInfo":"3.1.2","downloadLocation":"https://pypi.org/project/Flask/3.1.2/","filesAnalyzed":false,"licenseConcluded":"BSD-3-Clause","licenseDeclared":"BSD-3-Clause","copyrightText":"NOASSERTION"},
     {"SPDXID":"SPDXRef-Werkzeug","name":"Werkzeug","versionInfo":"3.1.3","downloadLocation":"https://pypi.org/project/Werkzeug/3.1.3/","filesAnalyzed":false,"licenseConcluded":"BSD-3-Clause","licenseDeclared":"BSD-3-Clause","copyrightText":"NOASSERTION"},
     {"SPDXID":"SPDXRef-Jinja2","name":"Jinja2","versionInfo":"3.1.6","downloadLocation":"https://pypi.org/project/Jinja2/3.1.6/","filesAnalyzed":false,"licenseConcluded":"BSD-3-Clause","licenseDeclared":"BSD-3-Clause","copyrightText":"NOASSERTION"},

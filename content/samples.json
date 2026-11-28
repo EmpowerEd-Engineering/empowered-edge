@@ -8,7 +8,7 @@
     "description": "Make sense of fractions with paper, sharing, and simple examples.",
     "body": "A fraction describes equal parts of a whole. In 3/4, the bottom number (4) tells you how many equal parts make the whole. The top number (3) tells you how many of those parts you have.\n\nExample: Fold a sheet of paper into four equal sections. Shade three. You shaded 3/4 of the sheet. Two of the four parts, 2/4, cover the same amount as one half, 1/2.\n\nTry: Draw two equal rectangles. Split one into halves and the other into fourths. Shade one half in the first. How many fourths cover the same area in the second?\n\nHint: The parts must be equal in size. Compare the shaded areas, not just the numbers.\n\nCheck: Two fourths equal one half. You can write 2/4 = 1/2. Explain this using your drawing.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "The water around us",
@@ -19,7 +19,7 @@
     "description": "Follow water as it changes state and moves through the environment.",
     "body": "Water can be a solid, a liquid, or a gas. Heat can turn liquid water into water vapor through evaporation. When water vapor cools, it can condense into tiny liquid droplets.\n\nExample: Droplets may appear on the outside of a cold cup. Water vapor in the surrounding air cools near the cup and condenses. The water did not pass through the cup.\n\nTry: Think about a puddle that becomes smaller on a warm day. Where might the water go? Draw its journey into the air and back as rain.\n\nHint: Evaporation changes liquid water into a gas. Condensation changes water vapor back into liquid.\n\nCheck: Water in the puddle can evaporate. In the atmosphere, water vapor can condense into droplets. Droplets in clouds can eventually fall as precipitation. This is part of the water cycle.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "Read like a detective",
@@ -30,7 +30,7 @@
     "description": "Use details from a short passage to support an inference.",
     "body": "An inference is an idea you form from clues and what you already know. Good readers separate what a text states directly from what they infer. Evidence is the detail that supports an idea.\n\nExample: Read: 'Nia placed a dripping umbrella by the door and shook water from her coat.' The passage does not say it is raining, but the wet umbrella and coat support that inference. Another explanation is possible, so an inference is not certainty.\n\nTry: What can you infer about the weather? Name two details from the passage that support your idea. Can you think of a different explanation?\n\nHint: Begin with 'I think ... because the text says ...'. Use the actual details, not a guess alone.\n\nCheck: Rain is a reasonable inference because both the umbrella and coat are wet. The passage does not tell us the time of day.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "A map is a way of seeing",
@@ -41,7 +41,7 @@
     "description": "Build a simple map and explore symbols, direction, and scale.",
     "body": "A map represents a place from a chosen point of view. Map symbols stand for real features, and a key explains those symbols. A direction arrow helps a reader orient the map.\n\nExample: Draw a rectangle for a classroom. Use small squares for desks and a line for the door. Add a key so a friend can understand your symbols. Mark the direction of north only if you know it.\n\nTry: Make a map of an imaginary learning center with a reading area, a door, and three tables. How would someone use it to find a book?\n\nHint: A useful map leaves out some details. Choose the features that help your reader find their way.\n\nCheck: Your map should include consistent symbols and a key. Real distances require a scale; a sketch without a scale should not be used to measure distance.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "Think in steps",
@@ -52,7 +52,7 @@
     "description": "Discover algorithms by describing an everyday task precisely.",
     "body": "An algorithm is a sequence of clear steps for completing a task. Order matters. A person or computer following instructions needs enough detail to act without guessing.\n\nExample: To find the largest of three numbers, keep the first as your current largest. Compare it with the second and replace it if the second is larger. Then compare the current largest with the third. Report the result.\n\nTry: Follow these steps with 8, 3, and 11. What is your current largest after each comparison? Try again with 8, 8, and 3.\n\nHint: Write down the current largest after each step. Equal numbers do not require a replacement.\n\nCheck: The first result is 11; the second is 8. Testing examples with equal values helps you check your algorithm.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "Turn a goal into a plan",
@@ -63,7 +63,7 @@
     "description": "Practice breaking a manageable goal into small, useful actions.",
     "body": "A useful plan connects a goal to actions you can take. Start with a specific goal, list the materials and time you have, and choose one small first step. Review what happened and adjust the plan.\n\nExample: 'Read more' is broad. 'Read one short lesson and write three questions before Friday' tells you what to do and how to check whether you did it.\n\nTry: Choose one learning goal for this week. Write a first step that takes ten minutes or less. What could make it hard, and what could you change?\n\nHint: A plan should fit the resources you actually have. If you cannot finish a step, make it smaller or ask someone for help.\n\nCheck: There is no single correct goal. Check that yours names an action, a realistic time, and a way to notice progress.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   },
   {
     "title": "A small dictionary for big ideas",
@@ -74,6 +74,6 @@
     "description": "Keep useful learning words close at hand.",
     "body": "A dictionary helps you understand words. These short definitions are a starting point; a word can have different meanings in different contexts.\n\nAlgorithm: A clear sequence of steps for completing a task.\n\nEvidence: Information or details used to support an explanation or claim.\n\nFraction: A number that can describe equal parts of a whole or a ratio of integers with a nonzero denominator.\n\nInference: A conclusion drawn from clues and reasoning.\n\nExample: In a science lesson, 'evidence' might be a measurement. In a reading lesson, it might be a sentence from a passage.\n\nTry: Choose one word. Write a sentence using it, then explain the word in your own way.\n\nHint: Look at the sentence around an unfamiliar word to help you work out its meaning.",
     "source": "Original sample written for EmpowerEd Edge, 2026",
-    "license": "CC0-1.0 (original sample text)"
+    "license": "CC BY-NC-SA 4.0 (original EmpowerEd educational content)"
   }
 ]

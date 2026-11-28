@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% block title %}Welcome{% endblock %} · EmpowerEd Edge</title>
-<link rel="icon" href="/static/brand/logo-transparent.png">
 <link rel="stylesheet" href="/static/access.css?v=8">
 </head>
 <body class="entry-body">
 <main class="entry-wrap" id="main">
-<a class="entry-brand" href="/welcome" aria-label="EmpowerEd welcome"><img src="/static/brand/logo-transparent.png" alt="" width="44" height="44"><span>EmpowerEd</span></a>
+<a class="entry-brand" href="/welcome" aria-label="EmpowerEd welcome"><span class="entry-brand-mark" aria-hidden="true">E</span><span>EmpowerEd</span></a>
 {% for category,message in get_flashed_messages(with_categories=true) %}<p class="entry-notice" role="alert">{{ message }}</p>{% endfor %}
 {% block content %}{% endblock %}
 <p class="entry-footnote">Education within reach. <span>Available offline on {{ device_id }}.</span></p>

@@ -24,7 +24,7 @@ class CourseTests(unittest.TestCase):
         self.assertIn(b'Why can a bird sit on one wire?', course)
         self.assertIn(b'charge', course)
         lesson = self.client.get('/course/electricity-circuits/lesson/bird-on-wire').data
-        for marker in [b'simulation-frame', b'Check & explain', b'potential', b'name="q1"']:
+        for marker in [b'Check & explain', b'potential', b'name="q1"']:
             self.assertIn(marker, lesson)
 
     def test_unknown_course_and_lesson_are_404(self):
