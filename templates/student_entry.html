@@ -1,0 +1,10 @@
+{% extends 'access_base.html' %}
+{% block title %}Student space{% endblock %}
+{% block content %}
+<section class="entry-panel choice-panel">
+<div class="entry-heading"><span class="entry-kicker">STUDENT SPACE</span><h1>How would you like to learn?</h1><p>Your profile keeps your work together. Guests can explore without an account.</p></div>
+<div class="role-grid">
+<form action="/entry/student" method="post" class="role-card"><input type="hidden" name="csrf" value="{{ csrf }}">{% with scene='student' %}{% include 'entry_art.html' %}{% endwith %}<h2>My student profile</h2><p>Use your learner code and PIN to see assignments and save your lesson checks.</p><button class="entry-button">Log in to my profile <span aria-hidden="true">→</span></button></form>
+<form action="/entry/guest" method="post" class="role-card"><input type="hidden" name="csrf" value="{{ csrf }}">{% with scene='explore' %}{% include 'entry_art.html' %}{% endwith %}<h2>Browse as a guest</h2><p>Explore lessons and activities. Guest learning has no personal progress record.</p><button class="entry-button secondary">Continue as guest <span aria-hidden="true">→</span></button></form>
+</div><a class="entry-back" href="/welcome">← Back to entry</a></section>
+{% endblock %}

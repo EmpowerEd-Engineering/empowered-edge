@@ -1,0 +1,32 @@
+[hidden]{display:none!important}
+.interactive-lesson{max-width:1050px;padding:32px}
+.learning-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:25px;font-size:12px;color:var(--muted)}
+.learning-badge{display:inline-block;background:#e8efff;color:#1d4ed8;font-size:11px;letter-spacing:1.2px;font-weight:800;border-radius:6px;padding:6px 10px}
+.learning-goal{margin:17px 0 24px;font-size:15px}.learning-goal strong{display:block;margin-bottom:3px}
+.learning-tabs{display:flex;gap:5px;padding:6px;background:#edf1f8;border-radius:12px;margin-bottom:24px}
+.learning-tabs button{flex:1;background:transparent;border:0;color:#52627a;font-size:14px;gap:10px;padding:12px;white-space:nowrap}
+.learning-tabs button[aria-selected=true]{background:#fff;color:#1d4ed8;box-shadow:0 2px 5px #15274412}
+.learning-tabs button span{font-size:11px;background:#eaf0ff;border-radius:4px;padding:2px 5px}
+.activity-panel{margin-bottom:27px}.activity-heading{margin-bottom:20px}.activity-heading p{font-size:15px;color:var(--muted);margin-bottom:0}.activity-heading .eyebrow{font-size:10px}
+.water-lab{display:grid;grid-template-columns:minmax(220px,1fr) minmax(220px,1.2fr);border:1px solid #dbe5f6;border-radius:15px;overflow:hidden}
+.particle-display{position:relative;min-height:310px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#e8f1ff;padding:22px;color:#1e40af}
+.model-caption{font-size:10px;letter-spacing:2px;font-weight:800}.model-note{font-size:10px;color:#52627a}.particle-display>strong{font-size:22px;margin-top:14px}
+.particles{width:210px;height:135px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);place-items:center;margin:12px auto}
+.particles i{display:block;width:16px;height:16px;background:#2c8bf6;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #2c8bf622}
+.particle-display[data-state=solid] .particles{width:155px;height:112px;transform:rotate(-7deg)}
+.particle-display[data-state=liquid] .particles{width:142px;height:100px;margin-top:45px;margin-bottom:0}
+.particle-display[data-state=liquid] .particles i:nth-child(even){transform:translate(7px,7px)}
+.particle-display[data-state=gas]{background:#f1edff;color:#5936a4}.particle-display[data-state=gas] .particles i{background:#7952cc}
+.particle-display[data-state=gas] .particles i:nth-child(3n){transform:translate(5px,-8px)}
+.lab-controls{padding:25px}.state-track{display:flex;gap:5px;margin-bottom:20px}.state-track span{flex:1;text-align:center;font-size:12px;padding:5px;border-radius:6px;background:#f2f4f8;color:#52627a}.state-track .current{background:#2c8bf6;color:#fff;font-weight:800}
+.lab-controls>p{font-size:14px;min-height:55px}.lab-buttons{display:flex;gap:9px;flex-wrap:wrap}.lab-buttons button{font-size:13px;flex:1;padding:11px 12px;white-space:nowrap}.lab-controls small{font-size:11px;display:block}.lab-feedback{border-inline-start:3px solid #2c8bf6;padding:10px 12px;background:#f2f6ff;margin:20px 0 12px}
+.continue-practice{margin-top:22px}
+.fraction-lab{background:#eff5ff;border:1px solid #dbe5f6;border-radius:15px;padding:25px}.fraction-lab>label{max-width:260px}.fraction-parts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:white;border:2px solid #1d4ed8;border-radius:10px;padding:7px;margin:22px 0}.fraction-parts[data-parts="2"]{grid-template-columns:repeat(2,1fr)}.fraction-parts[data-parts="8"]{grid-template-columns:repeat(8,1fr)}
+.fraction-parts button{border:1px solid #b4c8ef;border-radius:4px;background:#e4edff;color:#1e40af;min-height:90px;padding:6px}.fraction-parts button[aria-pressed=true]{background:#2c8bf6;color:#fff;border-color:#1d4ed8}
+.fraction-result{display:flex;align-items:center;gap:20px;margin-bottom:17px}.fraction-result strong{font-size:38px;color:#1d4ed8}.fraction-result span{font-size:15px}.fraction-lab>p{font-size:14px;color:var(--muted)}
+.activity-passage{font-size:21px;line-height:1.7;border-inline-start:4px solid #2c8bf6;background:#eff5ff;padding:25px;margin:0 0 20px;border-radius:0 12px 12px 0}
+.question-counter{display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:12px;margin-bottom:20px}.question-counter span:first-child{font-weight:800;color:#1d4ed8}
+.quiz-choice{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid #cbd7eb;border-radius:10px;margin:10px 0;cursor:pointer;font-size:16px;font-weight:500}.quiz-choice:has(input:checked){border:2px solid #2c8bf6;padding:15px;background:#f0f5ff}.quiz-choice input{width:20px;height:20px;flex-shrink:0;accent-color:#2c8bf6}.quiz-actions{display:flex;gap:12px;flex-wrap:wrap}.quiz-actions button{font-size:14px}
+.answer-feedback,.hint-box{padding:18px 20px;background:#fff3df;color:#6b470f;border:1px solid #e3c996;border-radius:10px;margin-top:20px;font-size:15px}.hint-box{background:#f2f5fc;border-color:#d2ddef;color:#334766}.answer-feedback.is-correct{background:#e7f5ef;border-color:#a7d6c2;color:#174b35}
+[data-next-question]{margin-top:20px}.lesson-complete{border:1px solid #c9d9f7;border-radius:16px;padding:30px;background:#f0f5ff}.lesson-complete h2{margin-top:18px}.lesson-complete .button,.lesson-complete button{margin:8px 8px 0 0;font-size:14px}button:disabled{cursor:default;opacity:.6}
+@media(max-width:650px){.interactive-lesson{padding:21px}.water-lab{grid-template-columns:1fr}.particle-display{min-height:250px}.particles{height:100px}.learning-topline{display:block}.learning-topline>span:last-child{display:block;margin-top:10px}.learning-tabs{gap:0;padding:4px}.learning-tabs button{font-size:12px;padding:11px 6px;gap:4px}.learning-tabs button span{display:none}.question-counter{flex-direction:column;gap:4px}.quiz-actions button{width:100%}.continue-practice{width:100%;font-size:14px}.fraction-parts[data-parts="8"]{grid-template-columns:repeat(4,1fr)}.fraction-parts button{min-height:70px}.fraction-lab{padding:16px}.activity-passage{font-size:18px;padding:20px}.lab-controls{padding:20px}.lesson-complete{padding:20px}.lesson-complete .button,.lesson-complete button{width:100%}}

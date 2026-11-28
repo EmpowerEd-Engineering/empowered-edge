@@ -1,0 +1,30 @@
+{% extends 'access_base.html' %}
+{% block title %}{{ 'Teacher' if role == 'teacher' else 'Student' }} walkthrough{% endblock %}
+{% block content %}
+{% if role == 'teacher' %}
+{% set slides=[
+('teacher','A clear next step for every learner.','Start in Learners, assignments & due dates. Create a nickname and a PIN; the Edge generates the learner code. Give the code and PIN to that learner.','Your dashboard','Manage learners and content from Teacher space. You can also browse Learn, Library and Search using the main navigation.'),
+('explore','Choose the right amount of learning.','Assign a whole course path for a sequence of lessons, a single guided lesson for one idea, or a video, simulation or workshop for a focused task.','Make the assignment clear','Choose one learner or all current learners, set the due date, and describe what they should make or explain.'),
+('review','Read the work. Help it improve.','Learners open their To Do, do the work, then select “Tell my teacher what I learned” to submit an example and explanation.','Submitted is ready for you','Read their submission, leave feedback, then mark reviewed or return it to To Do. Lesson checks and assignment submissions are separate records.'),
+('teacher','You’re ready to guide learning.','From the dashboard, open Learners, assignments & due dates to begin. Use Learn to explore paths and studios, or Library and Search to find resources.','Keep the right expectations','A submitted response is evidence to review, not proof of mastery. Work belongs to this Edge. Log out before sharing a teacher browser.')
+] %}
+{% else %}
+{% set slides=[
+('student','Find a path. Follow your curiosity.','Learn is the starting point. Course paths are bigger modules made of connected lessons. Open a path to see its lessons in order.','One step at a time','Guided lessons move from a question to an explanation, exploration, practice and checks. Back lets you revisit an idea.'),
+('explore','Explore, practise, create.','Watch local videos, try simulations, answer practice questions, or make something in a workshop. Different activities help you use an idea in different ways.','Know where to look','Learn has paths and studios. Offline collection has installed videos, simulations and readings. Library has local resources; Search helps you find topics.'),
+('review','Your assignments live in To Do.','When signed in, choose My learning to open your personal page. Each assignment shows your teacher’s instructions and a due date.','Finish the learning, then submit','Return to To Do and select “Tell my teacher what I learned.” Give an example and submit. Look here again for teacher feedback.'),
+('student','Make this learning your own.','Lesson checks save to your profile when you submit them. Workshop drafts may stay only in this browser; download work you want to keep.','Before you hand over the device','Signed-in learners should choose Switch learner. Guests can explore but cannot save profile progress or submit assignments.')
+] %}
+{% endif %}
+{% set slide=slides[step-1] %}
+<section class="entry-panel tour-panel">
+<div class="tour-top"><span class="entry-kicker">{{ 'TEACHER' if role == 'teacher' else ('STUDENT' if logged_in else 'GUEST') }} WALKTHROUGH</span><span class="tour-count">Step {{ step }} of {{ slides|length }}</span></div>
+<div class="tour-progress" aria-label="Walkthrough progress">{% for s in slides %}<span class="{{ 'active' if loop.index <= step else '' }}"></span>{% endfor %}</div>
+<div class="tour-grid"><div class="tour-visual">{% with scene=slide[0] %}{% include 'entry_art.html' %}{% endwith %}<span>{{ ['GET STARTED','FIND YOUR LEARNING','SHARE YOUR WORK','READY TO GO'][step-1] }}</span></div>
+<div class="tour-copy"><h1>{{ slide[1] }}</h1><p>{{ slide[2] }}</p><aside class="tour-tip"><h2>{{ slide[3] }}</h2><p>{{ slide[4] }}</p></aside></div></div>
+<div class="tour-actions">
+<a class="entry-back" href="{{ '?step=' ~ (step-1) if step>1 else ('/welcome' if role=='teacher' else '/entry/student') }}">← {{ 'Back' if step>1 else 'Entry options' }}</a>
+{% if step < slides|length %}<a class="entry-button" href="?step={{ step+1 }}">Next <span aria-hidden="true">→</span></a>
+{% else %}<form method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="entry-button">{{ 'Enter teacher dashboard' if role=='teacher' else ('Open my learning' if logged_in else 'Start guest browsing') }} →</button></form>{% endif %}
+</div></section>
+{% endblock %}

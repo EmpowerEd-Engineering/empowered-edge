@@ -1,0 +1,1647 @@
+[
+  {
+    "id": "early-math",
+    "title": "Small numbers, big ideas",
+    "subject": "Mathematics",
+    "level": "Early learners",
+    "art": "counting",
+    "description": "Count, combine, compare, and explain your thinking with objects, video, and practice from the Global Digital Library.",
+    "lessons": [
+      {
+        "id": "count",
+        "title": "One object, one count",
+        "goal": "Count a group once, without missing or repeating an object.",
+        "hook": "If you move five stones into a different shape, are there still five?",
+        "explain": [
+          "Match one number word to one object. Touch or move each object as you count it. The last number tells you how many objects are in the group.",
+          "The arrangement can change while the quantity stays the same. Counting slowly and consistently is more useful than guessing quickly."
+        ],
+        "tasks": [
+          "Watch the counting video. Pause and count each group before the answer.",
+          "Collect five small objects. Count in a line, a circle, and a scattered group. Record each total.",
+          "Ask a partner to count your objects. Explain how you avoided counting one twice."
+        ],
+        "checks": [
+          {
+            "prompt": "Five counters are spread farther apart. How many are there now?",
+            "choices": [
+              "Four",
+              "Five",
+              "More than five"
+            ],
+            "answer": 1,
+            "feedback": "Spacing changes the arrangement, not the number of counters."
+          },
+          {
+            "prompt": "Describe how you checked your count in two different arrangements."
+          }
+        ],
+        "transfer": "Hide some of your five objects under a cup. Count the visible ones and predict how many are hidden. Then check.",
+        "resource": "counting-video",
+        "tool": null,
+        "kind": "Watch & investigate",
+        "minutes": 20
+      },
+      {
+        "id": "combine",
+        "title": "Two groups become one",
+        "goal": "Use counting on to add within five.",
+        "hook": "You have two stones and receive three more. How could you find the total without starting over?",
+        "explain": [
+          "Addition combines groups. You can count all the objects, or start at the number in the first group and count on for each new object.",
+          "For 2 + 3, say two, then count on three steps: three, four, five. The total is five."
+        ],
+        "tasks": [
+          "Build 1 + 3 with counters. Show both groups before combining them.",
+          "Complete the six GDL questions below. For each one, draw the groups or use counters.",
+          "Choose two questions and explain counting all versus counting on."
+        ],
+        "checks": [
+          {
+            "prompt": "1 + 3 = ?",
+            "choices": [
+              "4",
+              "5",
+              "2"
+            ],
+            "answer": 0,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "1 + 1 = ?",
+            "choices": [
+              "3",
+              "4",
+              "2"
+            ],
+            "answer": 2,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "1 + 4  = ?",
+            "choices": [
+              "2",
+              "5",
+              "3"
+            ],
+            "answer": 1,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "2 + 1 = ?",
+            "choices": [
+              "3",
+              "5",
+              "2"
+            ],
+            "answer": 0,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "2 + 2 = ?",
+            "choices": [
+              "5",
+              "2",
+              "4"
+            ],
+            "answer": 2,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "2 + 3 = ?",
+            "choices": [
+              "3",
+              "5",
+              "4"
+            ],
+            "answer": 1,
+            "feedback": "Count the first group, then count on by the second group. Check the total with counters."
+          },
+          {
+            "prompt": "Choose two questions and describe how you checked their totals with counters or drawings."
+          }
+        ],
+        "transfer": "Make a story about four objects in two groups. Can you make another story with a different split?",
+        "resource": "gdl-add",
+        "tool": null,
+        "kind": "Explore & practise",
+        "minutes": 25
+      },
+      {
+        "id": "compare",
+        "title": "More, fewer, or the same?",
+        "goal": "Compare groups by matching one object from each group.",
+        "hook": "A long row has four counters. A short row has five. Which has more?",
+        "explain": [
+          "Match one object in the first group to one in the second. Leftover objects show which group has more.",
+          "Length and spacing can trick our eyes. Counting or matching checks the actual quantity."
+        ],
+        "tasks": [
+          "Make groups of three and five. Pair the objects and count those left over.",
+          "Make two different arrangements of four. Match them to prove the totals are equal.",
+          "Draw a misleading long row of three beside a close group of four. Ask a partner to explain."
+        ],
+        "checks": [
+          {
+            "prompt": "Four counters are matched with six. How many counters have no partner?",
+            "choices": [
+              "Two",
+              "Four",
+              "Six"
+            ],
+            "answer": 0,
+            "feedback": "Match four pairs. Two of the six counters are left over."
+          },
+          {
+            "prompt": "Describe a comparison that looked misleading. How did matching help you decide?"
+          }
+        ],
+        "transfer": "Plan cups for five learners. You have three cups. Show how many more you need.",
+        "resource": null,
+        "tool": null,
+        "kind": "Explore & practise",
+        "minutes": 20
+      },
+      {
+        "id": "number-story",
+        "title": "Make a number story",
+        "goal": "Represent a small real-world problem in objects, drawings, and numbers.",
+        "hook": "How many different ways can you explain the same total?",
+        "explain": [
+          "A number story connects an event to a calculation. Say what the groups represent, then show how they change.",
+          "A drawing, objects, and an equation should tell the same story. Checking all three helps you notice mistakes."
+        ],
+        "tasks": [
+          "Invent a story with a total of five or less. Act it out with counters.",
+          "Draw the story and write a matching addition equation.",
+          "Ask someone to solve your story without seeing your answer. Revise any unclear words."
+        ],
+        "checks": [
+          {
+            "prompt": "Two birds are joined by one bird. Which equation matches?",
+            "choices": [
+              "2 + 1 = 3",
+              "2 + 3 = 5",
+              "2 - 1 = 1"
+            ],
+            "answer": 0,
+            "feedback": "The story starts with two and adds one."
+          },
+          {
+            "prompt": "Write your own number story, its equation, and how you checked that they match."
+          }
+        ],
+        "transfer": "Change one number in your story. Explain how the answer changes and why.",
+        "resource": null,
+        "tool": null,
+        "kind": "Create & explain",
+        "minutes": 25
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "fractions",
+    "title": "Fractions you can see",
+    "subject": "Mathematics",
+    "level": "Primary / middle",
+    "art": "fractions",
+    "description": "Move from equal parts to equivalent fractions using video, an OpenStax reading, a real PhET model, and a sharing project.",
+    "lessons": [
+      {
+        "id": "equal-parts",
+        "title": "What makes a fair share?",
+        "goal": "Recognise that fraction parts must be equal.",
+        "hook": "Two people each get one piece of bread. Does that prove the shares are equal?",
+        "explain": [
+          "A whole can be divided in many ways. Fractions describe equal-sized parts of a specified whole.",
+          "The denominator counts equal parts in the whole. The numerator counts the parts selected. For 3/4, the whole has four equal parts and three are selected."
+        ],
+        "tasks": [
+          "Watch the video and pause to draw the examples.",
+          "Fold one paper rectangle into four equal parts. Shade three. Label the numerator and denominator.",
+          "Draw an unequal split and explain why simply counting the pieces would be misleading."
+        ],
+        "checks": [
+          {
+            "prompt": "A rectangle has four equal parts and three are shaded. What fraction is shaded?",
+            "choices": [
+              "4/3",
+              "3/4",
+              "1/3"
+            ],
+            "answer": 1,
+            "feedback": "Three selected parts out of four equal parts is 3/4."
+          },
+          {
+            "prompt": "Compare an equal split with an unequal split. Explain why equality of the parts matters."
+          }
+        ],
+        "transfer": "Would half of a large sheet always equal half of a small sheet? Explain what the whole is.",
+        "resource": "fractions-video",
+        "tool": null,
+        "kind": "Watch & model",
+        "minutes": 25
+      },
+      {
+        "id": "read-model",
+        "title": "Read a mathematical explanation",
+        "goal": "Connect words, fraction notation, and diagrams.",
+        "hook": "Can one fraction describe more than one whole?",
+        "explain": [
+          "Read the short OpenStax adaptation below. After each paragraph, draw an example rather than copying the sentence.",
+          "When numerator and denominator are equal, the selected equal parts make one whole. More selected parts can make a fraction greater than one."
+        ],
+        "tasks": [
+          "Draw 2/3 and label the whole and equal parts.",
+          "Use eight paper pieces that are each one fifth of a whole. Group five into one whole and count the remaining pieces.",
+          "Write one question the reading answered and one you still want to investigate."
+        ],
+        "checks": [
+          {
+            "prompt": "Eight fifths is equal to…",
+            "choices": [
+              "One whole and three fifths",
+              "Eight wholes",
+              "Three wholes and one fifth"
+            ],
+            "answer": 0,
+            "feedback": "Five fifths make one whole; three fifths remain."
+          },
+          {
+            "prompt": "Explain eight fifths using a diagram or a description of your paper pieces."
+          }
+        ],
+        "transfer": "Create another fraction greater than one. Describe it as wholes plus a remaining fraction.",
+        "resource": "openstax-fractions",
+        "tool": null,
+        "kind": "Read & represent",
+        "minutes": 20
+      },
+      {
+        "id": "equivalent",
+        "title": "Different pieces, same amount",
+        "goal": "Find and explain equivalent fractions in a model.",
+        "hook": "Can two fourths cover exactly the same amount as one half?",
+        "explain": [
+          "Equivalent fractions represent the same amount of the same whole. Splitting every piece into two equal pieces doubles both counts without changing the shaded amount.",
+          "A useful investigation changes one thing at a time and records a prediction before testing."
+        ],
+        "tasks": [
+          "Open the PhET simulation. Build 1/2, then 2/4 using the same kind of whole. Compare the shaded amounts.",
+          "Predict and test whether 2/3 equals 4/6. Record the result in a two-column table.",
+          "Find two more equivalent pairs. Explain the pattern using pieces, not only multiplication."
+        ],
+        "checks": [
+          {
+            "prompt": "Which is equivalent to 2/3?",
+            "choices": [
+              "2/6",
+              "4/6",
+              "3/4"
+            ],
+            "answer": 1,
+            "feedback": "Splitting each third into two equal parts makes sixths; two thirds become four sixths."
+          },
+          {
+            "prompt": "Record two equivalent pairs from the simulation and explain why the amounts stayed the same."
+          }
+        ],
+        "transfer": "A friend says 1/2 equals 1/4 because both have a numerator of one. Make a model that helps them reconsider.",
+        "resource": "fractions-sim",
+        "tool": null,
+        "kind": "Simulation investigation",
+        "minutes": 30
+      },
+      {
+        "id": "sharing-project",
+        "title": "Design a sharing plan",
+        "goal": "Use fractions to justify a fair sharing decision.",
+        "hook": "Three people share two identical flatbreads. What is a fair share?",
+        "explain": [
+          "Identify the whole, the number of people, and what fair means in your problem. A diagram can make your reasoning visible.",
+          "Dividing each bread into thirds gives six equal thirds. Each person can receive two thirds of one bread."
+        ],
+        "tasks": [
+          "Draw two equal circles or rectangles and show a fair split among three people.",
+          "Find a different-looking way to cut the same shares. Check the amounts are equal.",
+          "Write a short explanation and ask a partner to identify any assumptions you made."
+        ],
+        "checks": [
+          {
+            "prompt": "Two identical breads shared equally among three people gives each person…",
+            "choices": [
+              "1/3 of a bread",
+              "2/3 of a bread",
+              "3/2 of a bread"
+            ],
+            "answer": 1,
+            "feedback": "There are six thirds in total, so each of three people gets two thirds."
+          },
+          {
+            "prompt": "Describe your sharing plan, the fractions involved, and how you checked fairness."
+          }
+        ],
+        "transfer": "Repeat the challenge with three breads and four people. Explain the relationship to your first solution.",
+        "resource": null,
+        "tool": null,
+        "kind": "Project & transfer",
+        "minutes": 30
+      }
+    ],
+    "minutes": 105
+  },
+  {
+    "id": "reading",
+    "title": "Read, notice, explain",
+    "subject": "Reading",
+    "level": "Developing readers",
+    "art": "reading",
+    "description": "Read a short original story closely, use evidence, organise ideas, and write a clear explanation.",
+    "lessons": [
+      {
+        "id": "notice",
+        "title": "Look closely at the words",
+        "goal": "Separate what a text states from what you assume.",
+        "hook": "What do you know for certain after one reading?",
+        "explain": [
+          "Mina carried a small plant to the learning room. By the window, its leaves leaned toward the light. She turned the pot before leaving. The next week, the newest leaves leaned toward the window again. Mina wrote the dates and drew the leaves in her notebook.",
+          "A detail is something the text tells us. An inference combines a detail with reasoning. Keeping these separate makes your explanation stronger."
+        ],
+        "tasks": [
+          "Read the passage twice. On the first reading, say what happened; on the second, list five precise details.",
+          "Make two columns: stated in the text and my inference. Add three entries to each.",
+          "Compare with a partner. Find one claim neither of you can prove from the passage."
+        ],
+        "checks": [
+          {
+            "prompt": "Which detail is directly stated?",
+            "choices": [
+              "Mina watered the plant every day.",
+              "The newest leaves leaned toward the window.",
+              "The plant grew flowers."
+            ],
+            "answer": 1,
+            "feedback": "The passage explicitly describes the newest leaves leaning toward the window."
+          },
+          {
+            "prompt": "Quote or describe two details and one inference. Explain the difference."
+          }
+        ],
+        "transfer": "Read a sign or short message nearby. Separate its exact words from what you infer.",
+        "resource": null,
+        "tool": null,
+        "kind": "Close reading",
+        "minutes": 20
+      },
+      {
+        "id": "evidence",
+        "title": "Make an inference that holds up",
+        "goal": "Support an inference with relevant evidence.",
+        "hook": "How could Mina find out whether light affects the plant?",
+        "explain": [
+          "Mina carried a small plant to the learning room. By the window, its leaves leaned toward the light. She turned the pot before leaving. The next week, the newest leaves leaned toward the window again. Mina wrote the dates and drew the leaves in her notebook.",
+          "An inference should fit the evidence without claiming more than it supports. The plant’s behaviour suggests a connection with light, but the story does not prove every possible explanation."
+        ],
+        "tasks": [
+          "Write a claim about why Mina kept a notebook.",
+          "Underline the evidence supporting your claim and explain the connection.",
+          "Invent an alternative explanation. Identify what new observation would help you compare the explanations."
+        ],
+        "checks": [
+          {
+            "prompt": "Which evidence best supports the inference that Mina is investigating the plant?",
+            "choices": [
+              "She carried it.",
+              "She recorded dates and drew the leaves.",
+              "The room has a window."
+            ],
+            "answer": 1,
+            "feedback": "Recording changes over time supports the idea of an investigation."
+          },
+          {
+            "prompt": "State an inference, cite evidence, and explain one limit of what the evidence tells you."
+          }
+        ],
+        "transfer": "Write an inference about another short passage. Ask someone to challenge it with a question.",
+        "resource": null,
+        "tool": null,
+        "kind": "Evidence workshop",
+        "minutes": 25
+      },
+      {
+        "id": "sequence",
+        "title": "Put the idea in order",
+        "goal": "Summarise a sequence without adding unsupported events.",
+        "hook": "Which events matter most when explaining what Mina observed?",
+        "explain": [
+          "Mina carried a small plant to the learning room. By the window, its leaves leaned toward the light. She turned the pot before leaving. The next week, the newest leaves leaned toward the window again. Mina wrote the dates and drew the leaves in her notebook.",
+          "A summary keeps the important events and relationships. It leaves out invented details and unnecessary repetition."
+        ],
+        "tasks": [
+          "Write each key event on a small piece of paper and arrange the sequence.",
+          "Write a three-sentence summary using first, later, and finally only if they help.",
+          "Remove one sentence. Decide whether your reader can still understand the main observation."
+        ],
+        "checks": [
+          {
+            "prompt": "What happened after Mina turned the pot?",
+            "choices": [
+              "She recorded that new leaves leaned toward the window again.",
+              "The text says the plant died.",
+              "The window was moved."
+            ],
+            "answer": 0,
+            "feedback": "The next observation was that the new leaves again leaned toward the window."
+          },
+          {
+            "prompt": "Write a short summary. Explain one detail you left out and why."
+          }
+        ],
+        "transfer": "Explain the same story aloud in twenty seconds, then in one minute. What changes?",
+        "resource": null,
+        "tool": null,
+        "kind": "Organise & summarise",
+        "minutes": 20
+      },
+      {
+        "id": "publish",
+        "title": "Write so someone can follow",
+        "goal": "Draft, review, and revise an evidence-based explanation.",
+        "hook": "How can you make your reasoning easy for another reader to check?",
+        "explain": [
+          "Use a claim, relevant details, and an explanation connecting them. Clear writing is more than a long paragraph.",
+          "A useful revision changes meaning or clarity: add evidence, remove an unsupported claim, or choose a more precise word."
+        ],
+        "tasks": [
+          "Draft a paragraph explaining Mina’s investigation. Include two details from the passage.",
+          "Ask a reader to mark a clear sentence and a confusing sentence.",
+          "Revise your paragraph. Keep the first version so you can explain what improved."
+        ],
+        "checks": [
+          {
+            "prompt": "Which revision most strengthens an explanation?",
+            "choices": [
+              "Adding an unrelated adjective",
+              "Adding a detail that supports the main claim",
+              "Repeating the first sentence"
+            ],
+            "answer": 1,
+            "feedback": "Relevant evidence helps the reader check your reasoning."
+          },
+          {
+            "prompt": "Write your revised paragraph and describe one change you made after feedback."
+          }
+        ],
+        "transfer": "Use the same structure to explain something you learned in a science or maths lesson.",
+        "resource": null,
+        "tool": null,
+        "kind": "Writing project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 95
+  },
+  {
+    "id": "electricity",
+    "title": "Electricity & circuits",
+    "subject": "Science",
+    "level": "Middle / secondary",
+    "art": "circuit",
+    "description": "Seven connected lessons: charge, voltage, current, resistance, complete circuits, parallel paths, and a design challenge.",
+    "lessons": [
+      {
+        "id": "charge",
+        "title": "Charge has a story",
+        "goal": "Distinguish electric charge from the rate at which it flows.",
+        "hook": "When a lamp turns on, is charge being used up?",
+        "explain": [
+          "Charge is a property of matter. In a metal wire, mobile electrons can move through the material.",
+          "A circuit transfers energy. Charge is conserved rather than being consumed by a lamp. The battery provides an energy difference that can drive a current around a complete circuit."
+        ],
+        "tasks": [
+          "Draw a loop containing a battery and lamp. Mark where you think charge is before the switch closes.",
+          "Open the circuit simulation and compare an open circuit with a closed circuit.",
+          "Describe what changes when you connect the last wire. Separate observations from guesses."
+        ],
+        "checks": [
+          {
+            "prompt": "In a steady closed circuit, a lamp mainly…",
+            "choices": [
+              "Uses up all the charge",
+              "Transfers electrical energy to light and heat",
+              "Creates new electrons"
+            ],
+            "answer": 1,
+            "feedback": "The lamp transfers energy; it does not consume the circulating charge."
+          },
+          {
+            "prompt": "Describe an open and closed circuit you built and what changed."
+          }
+        ],
+        "transfer": "Explain to a friend why a loop matters without saying that the battery stores a supply of current.",
+        "resource": "circuit-sim",
+        "tool": null,
+        "kind": "Model & investigate",
+        "minutes": 25
+      },
+      {
+        "id": "voltage",
+        "title": "Why can a bird sit on one wire?",
+        "goal": "Explain why the potential difference between two contact points matters.",
+        "hook": "Does height above the ground explain why a bird can sit on a single wire?",
+        "explain": [
+          "Both feet on the same good conductor are at nearly the same electrical potential. That gives very little voltage across the bird’s body.",
+          "Touching two points at different potentials can drive current through a body if a conducting path exists. Moving along an ideal wire does not create a large voltage difference. This is a conceptual lesson, never an instruction to touch real wires."
+        ],
+        "tasks": [
+          "In the simulation, put a voltmeter across two points of the same wire. Record the reading.",
+          "Move the probes to opposite sides of the battery. Compare with your first measurement.",
+          "Draw both arrangements. Label the contact points and explain the difference."
+        ],
+        "checks": [
+          {
+            "prompt": "Which comparison matters for current through a body?",
+            "choices": [
+              "Its height alone",
+              "The potential difference across its contact points",
+              "Its colour"
+            ],
+            "answer": 1,
+            "feedback": "Potential difference across the body and resistance determine current in the simple model."
+          },
+          {
+            "prompt": "Use the two voltmeter measurements to explain the bird’s situation and why touching different potentials changes it."
+          }
+        ],
+        "transfer": "A squirrel touches two different conductors. What information would you need to reason about the situation? Keep this a paper model.",
+        "resource": "circuit-sim",
+        "tool": null,
+        "kind": "Prediction & measurement",
+        "minutes": 25
+      },
+      {
+        "id": "current",
+        "title": "Current is a rate",
+        "goal": "Relate current to charge passing a point per unit time.",
+        "hook": "If the current doubles, what has doubled?",
+        "explain": [
+          "Current is the rate of flow of electric charge. One ampere is one coulomb of charge per second.",
+          "In a simple series loop at steady state, the current is the same at each point. A lamp transfers energy; it does not reduce the amount of charge passing each second."
+        ],
+        "tasks": [
+          "Build a battery–lamp loop in the simulation. Measure current at two places.",
+          "Predict what happens when you open a switch, then test.",
+          "Record three observations and distinguish current from the visible animation speed."
+        ],
+        "checks": [
+          {
+            "prompt": "A current of two amperes means…",
+            "choices": [
+              "Two coulombs of charge pass a point each second",
+              "Two volts are stored in a wire",
+              "Two batteries are required"
+            ],
+            "answer": 0,
+            "feedback": "Current measures charge flow per unit time."
+          },
+          {
+            "prompt": "Compare the measurements at two positions and explain what they tell you."
+          }
+        ],
+        "transfer": "Create an analogy for current, then explain one way the analogy could mislead someone.",
+        "resource": "circuit-sim",
+        "tool": null,
+        "kind": "Explore & practise",
+        "minutes": 25
+      },
+      {
+        "id": "resistance",
+        "title": "Change one thing at a time",
+        "goal": "Use V = IR to predict changes in an ideal ohmic component.",
+        "hook": "What happens to current when resistance doubles and voltage stays fixed?",
+        "explain": [
+          "For an ohmic component under the model’s conditions, V = IR. Dividing gives I = V/R.",
+          "To test a relationship, hold one variable fixed and change the other. Keep a table of predictions and measurements. Real components can depart from this simple model."
+        ],
+        "tasks": [
+          "Watch the video. Pause to calculate current for 6 V and 3 ohms.",
+          "Write predictions for 6 V across 3, 6, and 12 ohms. Check each calculation.",
+          "Explain the pattern in words and note the assumption that voltage stays fixed."
+        ],
+        "checks": [
+          {
+            "prompt": "With 6 V across 3 ohms, current is…",
+            "choices": [
+              "18 A",
+              "2 A",
+              "0.5 A"
+            ],
+            "answer": 1,
+            "feedback": "I = V/R = 6/3 = 2 amperes."
+          },
+          {
+            "prompt": "Record the three calculations and explain what doubling resistance does when voltage stays fixed."
+          }
+        ],
+        "transfer": "A friend doubles voltage and resistance together. Predict the current compared with the starting case.",
+        "resource": "ohms-video",
+        "tool": null,
+        "kind": "Watch & calculate",
+        "minutes": 30
+      },
+      {
+        "id": "ohms-lab",
+        "title": "Test your electrical model",
+        "goal": "Compare numerical predictions with an interactive model.",
+        "hook": "Will your equation predict every reading in the simulation?",
+        "explain": [
+          "Use the Ohm’s Law simulation to explore voltage, resistance, and current. Pay attention to units: milliamps are thousandths of an amp.",
+          "A good test records the starting settings and varies only one quantity at a time. Disagreement is a reason to check units, settings, and assumptions."
+        ],
+        "tasks": [
+          "Make a table with voltage, resistance, predicted current, and observed current. Fill five rows.",
+          "Hold resistance fixed and double voltage. Then hold voltage fixed and double resistance.",
+          "Write two rules supported by the table and explain how you checked units."
+        ],
+        "checks": [
+          {
+            "prompt": "With resistance fixed, doubling voltage makes current…",
+            "choices": [
+              "Half as large",
+              "Twice as large",
+              "Unchanged"
+            ],
+            "answer": 1,
+            "feedback": "For this ohmic model, current is proportional to voltage when resistance is fixed."
+          },
+          {
+            "prompt": "Give two rows from your table, including units, and explain a pattern they support."
+          }
+        ],
+        "transfer": "Find two different voltage–resistance pairs that produce the same current.",
+        "resource": "ohms-sim",
+        "tool": null,
+        "kind": "Simulation laboratory",
+        "minutes": 30
+      },
+      {
+        "id": "parallel",
+        "title": "One path or two?",
+        "goal": "Compare series and parallel arrangements qualitatively.",
+        "hook": "If one lamp is disconnected, must the other go out?",
+        "explain": [
+          "Series components lie along one path. Opening that path stops the current around that loop.",
+          "Parallel branches provide separate paths between common points. Opening one branch can leave the other complete. Compare models using the same battery and lamps."
+        ],
+        "tasks": [
+          "Build two lamps in series. Disconnect one and record what happens.",
+          "Build two lamps in parallel. Disconnect one branch and record what happens to the other.",
+          "Draw both circuits. Mark the complete paths that remain after each change."
+        ],
+        "checks": [
+          {
+            "prompt": "Two lamps have independent complete parallel branches. Opening one branch…",
+            "choices": [
+              "Always breaks both branches",
+              "Can leave the other branch working",
+              "Creates extra charge"
+            ],
+            "answer": 1,
+            "feedback": "The other branch can still form a complete path with the battery."
+          },
+          {
+            "prompt": "Describe your two tests and use complete paths to explain the results."
+          }
+        ],
+        "transfer": "Which arrangement would allow two model lights to be switched independently? Draw it and justify your choice.",
+        "resource": "circuit-sim",
+        "tool": null,
+        "kind": "Compare & explain",
+        "minutes": 30
+      },
+      {
+        "id": "design",
+        "title": "Design a useful circuit",
+        "goal": "Combine a model, measurements, and a design explanation.",
+        "hook": "How could a model signal show whether a switch is open or closed?",
+        "explain": [
+          "Define a need before choosing parts. For example, a model indicator might light when a switch closes.",
+          "Use only the simulation for this project. A successful design includes a labelled diagram, expected behaviour, test results, and a limitation. Real sensing circuits need suitable components and supervision."
+        ],
+        "tasks": [
+          "Choose a model indicator problem and list what counts as success.",
+          "Build a virtual circuit and test at least three switch or connection conditions.",
+          "Prepare a design note: diagram, prediction, results, and one limitation. Ask a partner to review it."
+        ],
+        "checks": [
+          {
+            "prompt": "Which is the strongest evidence that a design works?",
+            "choices": [
+              "It looks complicated",
+              "Recorded tests against the stated requirements",
+              "A colourful drawing alone"
+            ],
+            "answer": 1,
+            "feedback": "Testing against clear requirements connects evidence to the design goal."
+          },
+          {
+            "prompt": "Describe your design, three tests, the results, and a limitation of the model."
+          }
+        ],
+        "transfer": "Revise the design so two indicators can operate independently. Explain what you changed.",
+        "resource": "circuit-sim",
+        "tool": null,
+        "kind": "Design project",
+        "minutes": 35
+      }
+    ],
+    "minutes": 200
+  },
+  {
+    "id": "skills-check-information",
+    "title": "Pause. Check. Decide.",
+    "subject": "Everyday essentials",
+    "level": "Everyday / digital skills",
+    "art": "decisions",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "notice",
+        "title": "Separate claim from evidence",
+        "goal": "Use evidence and a trusted source before acting on a message.",
+        "hook": "A forwarded message says everyone must act today. What supports the claim?",
+        "explain": [
+          "A claim is what someone asks you to believe. Evidence is information that can support or challenge it. A confident tone is not evidence.",
+          "Record the author, date, original context, and the action being requested. Unknown details are reasons to investigate."
+        ],
+        "tasks": [
+          "Invent two harmless school announcements: one with clear source details and one without.",
+          "Label the claim and evidence in each.",
+          "List what you would need to check before passing the message on."
+        ],
+        "checks": [
+          {
+            "prompt": "Which is useful evidence?",
+            "choices": [
+              "A named source with a date and supporting details",
+              "Many exclamation marks",
+              "A request to share quickly"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/check-information",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "compare",
+        "title": "Check the context",
+        "goal": "Use evidence and a trusted source before acting on a message.",
+        "hook": "Can a true photograph support a false caption?",
+        "explain": [
+          "A real image can be given the wrong date, place, or explanation. Separate authenticity from context.",
+          "Independent confirmation is more useful than several copies of the same original claim."
+        ],
+        "tasks": [
+          "Write two different captions for a drawing and discuss how they change its meaning.",
+          "Make a checklist for checking a message’s context.",
+          "Try all studio scenarios and explain your decisions."
+        ],
+        "checks": [
+          {
+            "prompt": "Two copied messages from the same source are…",
+            "choices": [
+              "Two independent confirmations",
+              "Still based on one source",
+              "Always false"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/check-information",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "respond",
+        "title": "Choose a useful response",
+        "goal": "Use evidence and a trusted source before acting on a message.",
+        "hook": "How could you ask for evidence without embarrassing someone?",
+        "explain": [
+          "A useful response can pause a rumour while respecting the person who shared it. Ask a clear question and explain what remains unknown.",
+          "For local safety or health decisions, consult a responsible local adult or service rather than relying on a practice scenario."
+        ],
+        "tasks": [
+          "Draft a respectful reply asking for the original source.",
+          "Rewrite it to be shorter without losing the question.",
+          "Role-play a conversation with someone who is uncertain."
+        ],
+        "checks": [
+          {
+            "prompt": "Which response is most useful?",
+            "choices": [
+              "You are always wrong.",
+              "Can we check the date and original source together?",
+              "I will share it first."
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/check-information",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Make a checking guide",
+        "goal": "Use evidence and a trusted source before acting on a message.",
+        "hook": "Could another learner use your guide without you?",
+        "explain": [
+          "A practical guide gives concrete actions and a reason for each. Test it on a new example.",
+          "Revise after feedback rather than assuming the first draft is clear."
+        ],
+        "tasks": [
+          "Make a five-step information checking guide.",
+          "Ask someone to use it on a made-up announcement.",
+          "Revise one unclear step and explain the change."
+        ],
+        "checks": [
+          {
+            "prompt": "A strong guide should…",
+            "choices": [
+              "Only say be careful",
+              "Give specific checks and reasons",
+              "Promise certainty every time"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/check-information",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "skills-small-learning-plan",
+    "title": "Make room for a small win",
+    "subject": "Everyday essentials",
+    "level": "Everyday / digital skills",
+    "art": "plan",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "choose",
+        "title": "Choose a manageable goal",
+        "goal": "Turn something you want to learn into one manageable action.",
+        "hook": "What can you demonstrate after one learning session?",
+        "explain": [
+          "A useful goal names an action you can demonstrate, such as making a page with a heading. Learn everything is too broad to guide one session."
+        ],
+        "tasks": [
+          "List three things you want to learn.",
+          "Choose one and define a visible result.",
+          "Use the planning studio to record a first attempt."
+        ],
+        "checks": [
+          {
+            "prompt": "Which goal is most specific?",
+            "choices": [
+              "Get better at everything",
+              "Write a three-sentence summary today",
+              "Become perfect"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/small-learning-plan",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "break-down",
+        "title": "Turn a goal into steps",
+        "goal": "Turn something you want to learn into one manageable action.",
+        "hook": "Which step can you start with the tools you have?",
+        "explain": [
+          "Break a goal into small actions with an order. Identify materials and a fallback if a resource is unavailable."
+        ],
+        "tasks": [
+          "Write four ordered steps.",
+          "Identify a possible obstacle and an alternative.",
+          "Estimate the time for each step, then try the first."
+        ],
+        "checks": [
+          {
+            "prompt": "If a step needs unavailable equipment, you should…",
+            "choices": [
+              "Abandon all learning",
+              "Plan an available alternative",
+              "Pretend it is complete"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/small-learning-plan",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "review",
+        "title": "Check what changed",
+        "goal": "Turn something you want to learn into one manageable action.",
+        "hook": "How will you know a practice session helped?",
+        "explain": [
+          "Compare a first attempt with a later attempt using the same criterion. A short reflection can identify the next useful practice."
+        ],
+        "tasks": [
+          "Keep a first attempt at your chosen skill.",
+          "Practise for a focused session and make a second attempt.",
+          "Compare them and identify a specific improvement."
+        ],
+        "checks": [
+          {
+            "prompt": "Useful evidence of progress is…",
+            "choices": [
+              "A comparison of two attempts",
+              "Time alone",
+              "An untested feeling"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/small-learning-plan",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Build a week of small wins",
+        "goal": "Turn something you want to learn into one manageable action.",
+        "hook": "How can your plan leave room for interruptions?",
+        "explain": [
+          "A flexible plan includes review and rest as well as new work. If a session is missed, adjust the next step rather than treating the whole plan as lost."
+        ],
+        "tasks": [
+          "Create a plan for three short sessions.",
+          "Add a review step and a backup option.",
+          "Ask someone to review whether the plan is realistic."
+        ],
+        "checks": [
+          {
+            "prompt": "A flexible plan includes…",
+            "choices": [
+              "Only new tasks",
+              "A way to adjust and review",
+              "No clear goal"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/small-learning-plan",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "skills-plan-a-budget",
+    "title": "Make a budget balance",
+    "subject": "Everyday essentials",
+    "level": "Everyday / digital skills",
+    "art": "budget",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "list",
+        "title": "Know what the plan needs",
+        "goal": "Add costs and check whether a plan fits a fixed amount.",
+        "hook": "Does a low price always mean an affordable total?",
+        "explain": [
+          "List quantities as well as prices. A budget compares the complete planned costs with the amount available."
+        ],
+        "tasks": [
+          "List three needs for a made-up learning project.",
+          "Record quantity, unit cost, and total for each.",
+          "Compare your list with a partner’s assumptions."
+        ],
+        "checks": [
+          {
+            "prompt": "Three items costing two units each cost…",
+            "choices": [
+              "Five",
+              "Six",
+              "Two"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/plan-a-budget",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "balance",
+        "title": "Make the numbers balance",
+        "goal": "Add costs and check whether a plan fits a fixed amount.",
+        "hook": "What happens when one cost rises?",
+        "explain": [
+          "Add costs before deciding a plan fits. A reserve is an amount you intentionally leave unspent for uncertainty."
+        ],
+        "tasks": [
+          "Use the budget studio with 20 available units.",
+          "Make three plans that fit and record the trade-offs.",
+          "Raise one cost and revise your plan."
+        ],
+        "checks": [
+          {
+            "prompt": "If costs total 17 and you have 20, the remainder is…",
+            "choices": [
+              "Three",
+              "Seventeen",
+              "Thirty-seven"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/plan-a-budget",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "compare",
+        "title": "Compare useful options",
+        "goal": "Add costs and check whether a plan fits a fixed amount.",
+        "hook": "What do you give up when you choose an option?",
+        "explain": [
+          "A cheaper option can have different quantities or benefits. State what matters before comparing."
+        ],
+        "tasks": [
+          "Invent two supply options with different quantities and prices.",
+          "Calculate unit costs and compare usefulness.",
+          "Explain your choice to someone with a different priority."
+        ],
+        "checks": [
+          {
+            "prompt": "A fair price comparison should consider…",
+            "choices": [
+              "Only package colour",
+              "Quantity and purpose as well as price",
+              "Only the larger number"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/plan-a-budget",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Present a budget someone can check",
+        "goal": "Add costs and check whether a plan fits a fixed amount.",
+        "hook": "Can another person reproduce your total?",
+        "explain": [
+          "A clear budget lists assumptions, calculations, the total, and the remaining amount. It also identifies an uncertainty."
+        ],
+        "tasks": [
+          "Prepare a complete 20-unit project budget.",
+          "Ask a partner to check your arithmetic.",
+          "Revise after a pretend price change and explain the effect."
+        ],
+        "checks": [
+          {
+            "prompt": "A checkable budget includes…",
+            "choices": [
+              "Only the final total",
+              "Quantities, costs, assumptions, and total",
+              "A promise that prices never change"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/plan-a-budget",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "skills-webpage-studio",
+    "title": "Build your first webpage",
+    "subject": "Create & code",
+    "level": "Everyday / digital skills",
+    "art": "web",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "structure",
+        "title": "Give a page a structure",
+        "goal": "Create a readable page with a heading, paragraph, and list.",
+        "hook": "What makes a heading different from a paragraph?",
+        "explain": [
+          "HTML labels the role of content. A heading introduces a topic; a paragraph develops an idea; a list groups related items."
+        ],
+        "tasks": [
+          "Sketch a page about a useful skill.",
+          "Write its heading, introduction, and three list items.",
+          "Build that structure in the webpage studio."
+        ],
+        "checks": [
+          {
+            "prompt": "Which element marks a paragraph?",
+            "choices": [
+              "p",
+              "h1",
+              "ul"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/webpage-studio",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "clarity",
+        "title": "Write for your reader",
+        "goal": "Create a readable page with a heading, paragraph, and list.",
+        "hook": "Could someone understand the page without asking you?",
+        "explain": [
+          "A useful page has a clear purpose and readable order. Meaningful headings help people scan and understand it."
+        ],
+        "tasks": [
+          "Give your page one clear audience.",
+          "Rewrite a vague heading to describe the topic.",
+          "Ask a partner to find one specific fact on the page."
+        ],
+        "checks": [
+          {
+            "prompt": "The clearest heading is usually…",
+            "choices": [
+              "One that describes the section",
+              "An unrelated slogan",
+              "A random number"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/webpage-studio",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "debug",
+        "title": "Find and fix a problem",
+        "goal": "Create a readable page with a heading, paragraph, and list.",
+        "hook": "What changed between the working and broken version?",
+        "explain": [
+          "Change one thing at a time when debugging. Compare the code with the preview and look for the smallest useful correction."
+        ],
+        "tasks": [
+          "Save a working copy of your HTML.",
+          "Remove one closing tag and inspect the result.",
+          "Restore it, then explain what you learned about the structure."
+        ],
+        "checks": [
+          {
+            "prompt": "A useful debugging approach is…",
+            "choices": [
+              "Change everything at once",
+              "Compare and change one thing at a time",
+              "Delete the project"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/webpage-studio",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Publish a useful mini-guide",
+        "goal": "Create a readable page with a heading, paragraph, and list.",
+        "hook": "What would make your webpage useful to another learner?",
+        "explain": [
+          "Create a small guide with a clear title, short explanation, and actionable steps. The studio exports an HTML file you can keep offline."
+        ],
+        "tasks": [
+          "Build a guide teaching one simple skill.",
+          "Ask a reader to try its steps and note confusion.",
+          "Revise and download your webpage."
+        ],
+        "checks": [
+          {
+            "prompt": "The best test of an instruction page is…",
+            "choices": [
+              "Whether someone can follow it",
+              "Its word count alone",
+              "How many headings it has"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/webpage-studio",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "skills-story-studio",
+    "title": "Tell a story that helps",
+    "subject": "Create & code",
+    "level": "Everyday / digital skills",
+    "art": "story",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "audience",
+        "title": "Choose who you want to help",
+        "goal": "Plan a short, useful video or audio story with a clear beginning, middle, and ending.",
+        "hook": "What should your audience understand or do afterward?",
+        "explain": [
+          "A useful story has a purpose and audience. Decide what is essential before adding detail."
+        ],
+        "tasks": [
+          "Choose one helpful topic.",
+          "Write who it is for and the desired outcome.",
+          "Plan an opening that makes the topic clear."
+        ],
+        "checks": [
+          {
+            "prompt": "A clear story purpose names…",
+            "choices": [
+              "An audience and an intended result",
+              "Only a camera model",
+              "As many topics as possible"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/story-studio",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "sequence",
+        "title": "Plan a beginning, middle, and ending",
+        "goal": "Plan a short, useful video or audio story with a clear beginning, middle, and ending.",
+        "hook": "What does the listener need to know first?",
+        "explain": [
+          "A sequence guides attention. Begin with context, develop the idea, and end with a useful conclusion or action."
+        ],
+        "tasks": [
+          "Use the storyboard studio to draft three parts.",
+          "Read them aloud and check transitions.",
+          "Reorder a confusing part and explain the improvement."
+        ],
+        "checks": [
+          {
+            "prompt": "A useful ending should…",
+            "choices": [
+              "Introduce unrelated ideas",
+              "Connect to the purpose",
+              "Repeat every word"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/story-studio",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "record",
+        "title": "Prepare a clear recording",
+        "goal": "Plan a short, useful video or audio story with a clear beginning, middle, and ending.",
+        "hook": "How can you make the message understandable with simple tools?",
+        "explain": [
+          "A recording plan includes the words, a quiet setting where available, and a way to check clarity. Ask permission before recording other people."
+        ],
+        "tasks": [
+          "Rehearse a short script and time it.",
+          "Record with an available device, or perform live if none is available.",
+          "Listen or ask a listener to identify one unclear moment."
+        ],
+        "checks": [
+          {
+            "prompt": "Before recording another person, you should…",
+            "choices": [
+              "Ask their permission",
+              "Record secretly",
+              "Assume silence means yes"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/story-studio",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Revise a story that helps",
+        "goal": "Plan a short, useful video or audio story with a clear beginning, middle, and ending.",
+        "hook": "What feedback would make your next version stronger?",
+        "explain": [
+          "Test whether your audience can state the main idea and follow the suggested action. Revise specific weaknesses."
+        ],
+        "tasks": [
+          "Share a practice version with a willing listener.",
+          "Ask what they understood and what was unclear.",
+          "Revise the script and keep both versions to compare."
+        ],
+        "checks": [
+          {
+            "prompt": "The most actionable feedback is…",
+            "choices": [
+              "It is bad",
+              "The second step is unclear because a word is missing",
+              "No explanation"
+            ],
+            "answer": 1,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/story-studio",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  },
+  {
+    "id": "skills-code-a-route",
+    "title": "Program a route",
+    "subject": "Create & code",
+    "level": "Everyday / digital skills",
+    "art": "robot",
+    "description": "A four-part workshop: prepare, practise, test, and create a project you can explain.",
+    "lessons": [
+      {
+        "id": "sequence",
+        "title": "Say exactly what should happen",
+        "goal": "Write, run, and debug a sequence of instructions.",
+        "hook": "Would another person follow your instructions the same way?",
+        "explain": [
+          "An algorithm is a sequence of clear steps. Direction words need a shared starting point and orientation."
+        ],
+        "tasks": [
+          "Write directions for a small route on paper.",
+          "Ask someone to follow them literally.",
+          "Revise any ambiguous instruction."
+        ],
+        "checks": [
+          {
+            "prompt": "An algorithm needs…",
+            "choices": [
+              "A clear sequence",
+              "Only a goal",
+              "Unexplained guesses"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/code-a-route",
+        "kind": "Plan & explore",
+        "minutes": 20
+      },
+      {
+        "id": "predict",
+        "title": "Predict before you run",
+        "goal": "Write, run, and debug a sequence of instructions.",
+        "hook": "Where will the explorer finish after your commands?",
+        "explain": [
+          "Tracing a program means following each command in order before running it. Keep track of position after each step."
+        ],
+        "tasks": [
+          "Open the route studio and identify the start, goal, and obstacles.",
+          "Write a route and trace it on paper.",
+          "Run it and compare the result with your prediction."
+        ],
+        "checks": [
+          {
+            "prompt": "Tracing means…",
+            "choices": [
+              "Following each instruction in order",
+              "Guessing the last position",
+              "Deleting difficult steps"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/code-a-route",
+        "kind": "Studio practice",
+        "minutes": 20
+      },
+      {
+        "id": "debug",
+        "title": "Find the first wrong step",
+        "goal": "Write, run, and debug a sequence of instructions.",
+        "hook": "Can one small change repair your route?",
+        "explain": [
+          "A useful debugging strategy finds the first difference between expected and actual behaviour. Fix that step and test again."
+        ],
+        "tasks": [
+          "Create a route with one deliberate wrong command.",
+          "Find the first incorrect position by tracing.",
+          "Repair one command and rerun the route."
+        ],
+        "checks": [
+          {
+            "prompt": "Start debugging by finding…",
+            "choices": [
+              "The first mismatch with your prediction",
+              "A random command",
+              "A new computer"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/code-a-route",
+        "kind": "Test & revise",
+        "minutes": 20
+      },
+      {
+        "id": "project",
+        "title": "Design a route challenge",
+        "goal": "Write, run, and debug a sequence of instructions.",
+        "hook": "How do you know your puzzle is solvable?",
+        "explain": [
+          "A good challenge has clear rules and at least one tested solution. Compare routes for correctness before comparing their lengths."
+        ],
+        "tasks": [
+          "Draw a new grid, start, goal, and obstacles on paper.",
+          "Write and test a solution with a partner.",
+          "Find a second solution and compare the number of commands."
+        ],
+        "checks": [
+          {
+            "prompt": "A shorter route is useful only if it…",
+            "choices": [
+              "Still follows the rules and reaches the goal",
+              "Skips the goal",
+              "Ignores obstacles"
+            ],
+            "answer": 0,
+            "feedback": "Check the explanation above and connect your choice to the purpose of the task."
+          },
+          {
+            "prompt": "Describe your attempt, a specific result, and one change you made or would make next."
+          }
+        ],
+        "transfer": "Try the skill with a different example or audience. Record what still works and what you need to change.",
+        "resource": null,
+        "tool": "/workshop/code-a-route",
+        "kind": "Final project",
+        "minutes": 30
+      }
+    ],
+    "minutes": 90
+  }
+]

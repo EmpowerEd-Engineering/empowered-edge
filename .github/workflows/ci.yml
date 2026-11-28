@@ -1,0 +1,35 @@
+name: core checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install runtime and audit tools
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt pip-audit bandit
+      - name: Compile source
+        run: python -m compileall -q edge tests scripts
+      - name: Static security analysis
+        run: bandit -q -r edge scripts
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Audit Python dependencies
+        run: pip-audit -r requirements.txt
+      - name: Build and validate clean-core preview
+        run: python scripts/build_clean_core.py && python scripts/validate_release.py release-staging/empowered-edge-0.1.0-prelicense-core.zip
+      - name: Basic secret-path check
+        run: |
+          if git ls-files | grep -E '(^|/)(data|uploads|Backups)/|(^|/)(config\.json|\.env|session\.key|edge\.sqlite3)$'; then
+            echo "Private runtime files are tracked" >&2
+            exit 1
+          fi

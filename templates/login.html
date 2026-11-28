@@ -1,0 +1,9 @@
+{% extends 'access_base.html' %}
+{% block title %}Teacher sign in{% endblock %}
+{% block content %}
+<section class="entry-panel login-panel"><div class="login-visual">{% with scene='teacher' %}{% include 'entry_art.html' %}{% endwith %}<p>A little guidance.<br>A world of possibility.</p></div>
+<div class="login-content"><span class="entry-kicker">TEACHER SPACE</span><h1>Welcome back.</h1>
+{% if configured %}<p>Enter the teacher passcode for this Edge. Your walkthrough follows sign-in.</p><form method="post" class="entry-form"><input name="csrf" type="hidden" value="{{ csrf }}"><label for="password">Teacher passcode</label><input id="password" name="password" type="password" maxlength="256" autocomplete="current-password" required><button class="entry-button">Sign in &amp; continue →</button></form>
+{% else %}<p>Teacher access needs to be set up on this device. Close the platform and use “Set Up Teacher Password” in the EmpowerEd folder.</p>{% endif %}
+<a class="entry-back" href="/welcome">← Back to entry</a></div></section>
+{% endblock %}

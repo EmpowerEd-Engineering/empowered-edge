@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "check-information",
+    "track": "Everyday essentials",
+    "title": "Pause. Check. Decide.",
+    "tag": "Information skills",
+    "minutes": 15,
+    "kind": "decisions",
+    "goal": "Use evidence and a trusted source before acting on a message.",
+    "intro": "Messages can be incomplete, outdated, or mistaken—even when someone shares them with good intentions. You can pause before deciding what to do.",
+    "steps": [
+      "Look for who created the message, when it was made, and what evidence it gives.",
+      "Separate what the message actually says from what you assume.",
+      "For information affecting your safety, check with a trusted adult or a responsible local service. This lesson cannot verify local conditions."
+    ],
+    "task": "Choose what you would do in each situation. Explain your reasoning to someone you trust.",
+    "questions": [
+      {
+        "prompt": "A forwarded message says the learning centre has moved. It has no date or named source. What is a useful next step?",
+        "choices": [
+          "Share it immediately.",
+          "Check with the teacher or centre before changing your plan.",
+          "Assume all forwarded messages are false."
+        ],
+        "answer": 1,
+        "explanation": "A named, responsible source can confirm the current arrangement. An undated message alone is not enough."
+      },
+      {
+        "prompt": "A photograph is real. Does that prove the caption’s place and date are correct?",
+        "choices": [
+          "Yes, a real photo proves every claim.",
+          "No. The place and date need checking too."
+        ],
+        "answer": 1,
+        "explanation": "A genuine photo can be reused with an inaccurate caption. Check the context as well as the image."
+      },
+      {
+        "prompt": "Someone pressures you to share your name and exact location to receive a prize. What should you do?",
+        "choices": [
+          "Share the details quickly.",
+          "Send a friend’s details instead.",
+          "Pause and ask a trusted adult to help check it."
+        ],
+        "answer": 2,
+        "explanation": "Pressure is a reason to slow down. Protect your own and other people’s personal details."
+      }
+    ],
+    "reflection": "What two things will you check before trusting a message?",
+    "arabic": {
+      "title": "توقّف. تحقّق. قرّر.",
+      "goal": "استخدم الأدلة ومصدراً موثوقاً قبل التصرّف بناءً على رسالة.",
+      "intro": "قد تكون الرسائل ناقصة أو قديمة أو غير صحيحة، حتى عندما يشاركها شخص بحسن نية. يمكنك التوقّف والتفكير قبل اتخاذ القرار.",
+      "steps": [
+        "ابحث عن مصدر الرسالة وتاريخها والأدلة التي تقدّمها.",
+        "ميّز بين ما تقوله الرسالة فعلاً وما تفترضه أنت.",
+        "إذا كانت المعلومة تتعلّق بسلامتك، فتحقّق منها مع شخص بالغ موثوق أو جهة محلية مسؤولة. لا يستطيع هذا الدرس التحقّق من الظروف المحلية."
+      ],
+      "task": "اختر ما ستفعله في كل موقف، ثم اشرح السبب لشخص تثق به.",
+      "questions": [
+        {
+          "prompt": "تقول رسالة مُعاد توجيهها إن مركز التعلّم انتقل. لا تحتوي على تاريخ أو مصدر معروف. ما الخطوة المناسبة؟",
+          "choices": [
+            "أنشرها فوراً.",
+            "أتحقّق مع المعلّم أو المركز قبل تغيير خطتي.",
+            "أفترض أن كل الرسائل المعاد توجيهها كاذبة."
+          ],
+          "answer": 1,
+          "explanation": "يمكن للمصدر المسؤول تأكيد الترتيبات الحالية. لا تكفي رسالة بلا تاريخ."
+        },
+        {
+          "prompt": "الصورة حقيقية. هل هذا يثبت صحة المكان والتاريخ المكتوبين تحتها؟",
+          "choices": [
+            "نعم، الصورة الحقيقية تثبت كل الادعاءات.",
+            "لا، يجب التحقّق من المكان والتاريخ أيضاً."
+          ],
+          "answer": 1,
+          "explanation": "قد تُستخدم صورة حقيقية مع وصف غير صحيح. تحقّق من السياق أيضاً."
+        },
+        {
+          "prompt": "يضغط عليك شخص لإرسال اسمك وموقعك الدقيق للحصول على جائزة. ماذا تفعل؟",
+          "choices": [
+            "أرسل المعلومات بسرعة.",
+            "أرسل معلومات صديق بدلاً منها.",
+            "أتوقّف وأطلب مساعدة شخص بالغ موثوق للتحقّق."
+          ],
+          "answer": 2,
+          "explanation": "الضغط سبب للتأنّي. احمِ معلوماتك الشخصية ومعلومات الآخرين."
+        }
+      ],
+      "reflection": "ما الأمران اللذان ستتحقّق منهما قبل الوثوق برسالة؟"
+    }
+  },
+  {
+    "slug": "small-learning-plan",
+    "track": "Everyday essentials",
+    "title": "Make room for a small win",
+    "tag": "Learning skills",
+    "minutes": 15,
+    "kind": "plan",
+    "goal": "Turn something you want to learn into one manageable action.",
+    "intro": "Learning can happen in small pieces. Choose a skill you care about and use the time and materials available today.",
+    "steps": [
+      "Choose one small outcome: write three sentences, solve two fraction questions, or make one webpage heading.",
+      "Choose a step that fits your time and available materials. Paper is enough for many tasks.",
+      "After trying, notice what worked. Change the next step if you need to. A missed day does not erase earlier learning."
+    ],
+    "task": "Build a three-part plan. Use an imaginary learner if you prefer.",
+    "fields": [
+      "What would you like to learn?",
+      "What small action can you try today?",
+      "How will you check what you learned?"
+    ],
+    "reflection": "What could you make smaller if your first plan is too difficult?",
+    "arabic": {
+      "title": "خطوة صغيرة نحو التعلّم",
+      "goal": "حوّل مهارة تريد تعلّمها إلى خطوة بسيطة يمكنك البدء بها.",
+      "intro": "يمكن أن يحدث التعلّم على خطوات صغيرة. اختر مهارة تهمّك واستخدم الوقت والمواد المتاحة اليوم.",
+      "steps": [
+        "اختر نتيجة صغيرة: اكتب ثلاث جمل، أو حلّ مسألتين عن الكسور، أو أنشئ عنواناً لصفحة ويب.",
+        "اختر خطوة تناسب وقتك والمواد المتاحة. يكفي الورق لكثير من الأنشطة.",
+        "بعد المحاولة، لاحظ ما نجح وعدّل الخطوة التالية عند الحاجة. يوم فاتك لا يمحو ما تعلّمته من قبل."
+      ],
+      "task": "اكتب خطة من ثلاثة أجزاء. يمكنك استخدام متعلّم خيالي إذا أردت.",
+      "fields": [
+        "ما الذي تريد تعلّمه؟",
+        "ما الخطوة الصغيرة التي يمكنك تجربتها اليوم؟",
+        "كيف ستتحقّق مما تعلّمته؟"
+      ],
+      "reflection": "ما الذي يمكنك تبسيطه إذا كانت خطتك الأولى صعبة؟"
+    }
+  },
+  {
+    "slug": "plan-a-budget",
+    "track": "Everyday essentials",
+    "title": "Make a budget balance",
+    "tag": "Everyday mathematics",
+    "minutes": 20,
+    "kind": "budget",
+    "goal": "Add costs and check whether a plan fits a fixed amount.",
+    "intro": "A budget is a mathematical model: money available minus costs. Use pretend amounts here. The same arithmetic works with any currency.",
+    "steps": [
+      "Start with the total available. List each cost once.",
+      "Subtract the costs from the total to find what remains. A negative result means the plan costs too much.",
+      "Compare two plans. Explain what you changed and why; the cheapest choice is not automatically the best one."
+    ],
+    "task": "You have 20 pretend units for a group project. Adjust supplies, travel, and a reserve until at least 3 units remain.",
+    "reflection": "What did you change to make the plan fit? What would happen if the supplies cost 2 more units?"
+  },
+  {
+    "slug": "webpage-studio",
+    "track": "Create & code",
+    "title": "Build your first webpage",
+    "tag": "HTML studio",
+    "minutes": 30,
+    "kind": "web",
+    "goal": "Create a readable page with a heading, paragraph, and list.",
+    "intro": "HTML describes the structure of a webpage. An opening tag such as <p> begins a paragraph; </p> closes it. Change the example and see your page take shape.",
+    "steps": [
+      "Use <h1> for the main heading and <p> for a paragraph. Match each opening tag with a closing tag.",
+      "Make a list with <ul> and at least two <li> items inside it.",
+      "Choose a topic you know. Explain it clearly, check the preview, then download your page."
+    ],
+    "task": "Make a page teaching someone three things about your favourite skill. Include one main heading, a paragraph, and at least two list items.",
+    "starter": "<h1>My learning corner</h1>\n<p>I want to learn how to make useful things.</p>\n<h2>Things to try</h2>\n<ul>\n  <li>Build a webpage</li>\n  <li>Explain an idea with a story</li>\n</ul>",
+    "reflection": "What is the difference between a heading and a paragraph? How did you make your page easier to read?"
+  },
+  {
+    "slug": "story-studio",
+    "track": "Create & code",
+    "title": "Tell a story that helps",
+    "tag": "Content creation",
+    "minutes": 30,
+    "kind": "story",
+    "goal": "Plan a short, useful video or audio story with a clear beginning, middle, and ending.",
+    "intro": "Good content starts with an audience and a purpose. A storyboard lets you plan before using a camera or editing software. You can practise with drawings and invented characters.",
+    "steps": [
+      "Pick one audience and one useful idea. A 30–60 second explanation should focus on a small topic.",
+      "Plan three scenes: introduce the idea, demonstrate it, then recap. Write both what the audience sees and what they hear.",
+      "Check facts, use your own work or material with permission, and ask before recording someone. Avoid showing private information. Add captions so the story also makes sense without sound."
+    ],
+    "task": "Plan a short explanation of a skill you can demonstrate. This studio creates a storyboard, not a finished video.",
+    "fields": [
+      "Audience and the one idea they should learn",
+      "Scene 1: opening image and spoken words",
+      "Scene 2: demonstration and spoken words",
+      "Scene 3: recap and caption"
+    ],
+    "reflection": "Would someone understand your story with the sound off? What could you simplify?"
+  },
+  {
+    "slug": "code-a-route",
+    "track": "Create & code",
+    "title": "Program a route",
+    "tag": "Coding foundations",
+    "minutes": 20,
+    "kind": "robot",
+    "goal": "Write, run, and debug a sequence of instructions.",
+    "intro": "A program follows precise instructions. Here, each command moves the explorer one square. The computer does what you tell it, so testing is part of creating.",
+    "steps": [
+      "Look at the start, goal, and blocked squares. Plan a route before adding commands.",
+      "Add directions in order, then run your program. If it stops, read which step caused the problem.",
+      "Use Undo to change your sequence and run it again. Repeated directions are a pattern you could later express with a loop."
+    ],
+    "task": "Guide the explorer from the top-left square to the star at the bottom right. Avoid the blocked squares.",
+    "reflection": "How many moves did your route use? Explain how a repeated group of commands could become a loop."
+  }
+]

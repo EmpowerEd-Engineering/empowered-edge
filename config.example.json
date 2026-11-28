@@ -1,0 +1,8 @@
+{
+  "device_id": "EDGE-001",
+  "data_dir": "data",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "secure_cookie": false,
+  "force_search_fallback": false
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=EmpowerEd Edge local learning library
+After=network.target
+
+[Service]
+Type=simple
+User=empowered
+Group=empowered
+WorkingDirectory=/opt/empowered-edge
+Environment=EDGE_DATA_DIR=/var/lib/empowered-edge
+Environment=EDGE_HOST=127.0.0.1
+Environment=EDGE_PORT=8080
+Environment=EDGE_DEVICE_ID=EDGE-001
+ExecStart=/opt/empowered-edge/.venv/bin/python /opt/empowered-edge/manage.py serve
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/empowered-edge
+
+[Install]
+WantedBy=multi-user.target

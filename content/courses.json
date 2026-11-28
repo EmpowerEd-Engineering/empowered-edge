@@ -1,0 +1,25 @@
+[
+  {
+    "id": "electricity-circuits",
+    "title": "Electricity & Circuits",
+    "tagline": "From invisible charge to useful machines.",
+    "description": "A guided path for making sense of charge, voltage, current, resistance, and the circuits that connect them.",
+    "color": "blue",
+    "lessons": [
+      {"id": "charge", "title": "Charge", "question": "What is moving?", "state": "ready"},
+      {"id": "voltage", "title": "Voltage", "question": "What creates a push?", "state": "next"},
+      {"id": "current", "title": "Current", "question": "What flows through a path?", "state": "next"},
+      {"id": "resistance", "title": "Resistance", "question": "What makes flow harder?", "state": "next"},
+      {"id": "circuits", "title": "Circuits", "question": "How does a loop work?", "state": "next"},
+      {"id": "series-parallel", "title": "Series & parallel", "question": "What changes when paths split?", "state": "next"},
+      {"id": "sensors", "title": "Sensors & real applications", "question": "How can a circuit notice the world?", "state": "next"}
+    ],
+    "flagship": {
+      "id": "bird-on-wire",
+      "title": "Why can a bird sit on a power line?",
+      "skill": "potential_difference",
+      "scenes": ["prediction", "explore", "discovery", "explanation", "application", "reflection"],
+      "description": "Use a simple model to discover why the voltage difference across an object matters more than its height above the ground."
+    }
+  }
+]

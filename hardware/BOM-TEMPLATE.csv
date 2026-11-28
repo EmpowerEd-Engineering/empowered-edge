@@ -1,0 +1,2 @@
+item_id,component,manufacturer,manufacturer_part_number,quantity,source_url,license_or_terms,substitution_notes,verification_status
+EXAMPLE-001,Raspberry Pi computer,TBD,TBD,1,TBD,Third-party hardware terms,TBD,template-only

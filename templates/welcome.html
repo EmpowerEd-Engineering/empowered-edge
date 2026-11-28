@@ -1,0 +1,9 @@
+{% extends 'access_base.html' %}
+{% block content %}
+<section class="entry-panel choice-panel">
+<div class="entry-heading"><span class="entry-kicker">LEARNING STARTS HERE</span><h1>A world of learning.<br>Right here.</h1><p>Welcome to your Edge. Choose your space to get started.</p></div>
+<div class="role-grid">
+<a class="role-card role-link" href="/onboarding/teacher">{% with scene='teacher' %}{% include 'entry_art.html' %}{% endwith %}<h2>Teacher space</h2><p>Plan learning, assign work and support every learner.</p><span class="role-action">Enter as a teacher <span aria-hidden="true">→</span></span></a>
+<a class="role-card role-link" href="/entry/student">{% with scene='student' %}{% include 'entry_art.html' %}{% endwith %}<h2>Student space</h2><p>Open your profile or explore the Edge as a guest.</p><span class="role-action">Enter as a student <span aria-hidden="true">→</span></span></a>
+</div></section>
+{% endblock %}

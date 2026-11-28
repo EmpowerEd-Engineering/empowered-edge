@@ -1,0 +1,18 @@
+<section class="daily-card" aria-labelledby="daily-challenge-title">
+  <div class="daily-art">
+    {% with kind='robot' %}{% include 'workshop_art.html' %}{% endwith %}
+    <span>ONE QUESTION · ONE IDEA</span>
+  </div>
+  <div class="daily-copy">
+    <span class="eyebrow">THE DAILY DISCOVERY · LOGIC</span>
+    <h2 id="daily-challenge-title">A little pattern. A big idea.</h2>
+    <p>2, 6, 12, 20, … What comes next?</p>
+    <div class="daily-choices" role="group" aria-label="Choose the next number">
+      <button type="button" data-daily-answer="28">28</button>
+      <button type="button" data-daily-answer="30">30</button>
+      <button type="button" data-daily-answer="32">32</button>
+    </div>
+    <p class="daily-feedback" role="status">Take a guess. That’s where discovery starts.</p>
+  </div>
+  <span class="daily-badge" aria-hidden="true">?</span>
+</section>

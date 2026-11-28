@@ -1,0 +1,24 @@
+<div class="workshop-art art-{{ kind }}" aria-hidden="true">
+<svg viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+{% if kind == 'decisions' %}
+<rect x="54" y="30" width="132" height="99" rx="12" fill="white"/><path d="M73 52h62M73 69h91M73 86h52" stroke="#A3B3CD" stroke-width="6" stroke-linecap="round"/><circle cx="201" cy="72" r="32" fill="#DBE9FF" stroke="#2c8bf6" stroke-width="7"/><path d="m224 96 25 26M188 72l9 9 18-20" stroke="#2c8bf6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+{% elif kind == 'plan' %}
+<path d="M51 114h63V79h63V44h70" stroke="#C7B9EC" stroke-width="4" stroke-dasharray="6 6"/><rect x="51" y="96" width="54" height="36" rx="9" fill="white"/><rect x="123" y="61" width="54" height="71" rx="9" fill="#D7C8F1"/><rect x="195" y="26" width="54" height="106" rx="9" fill="#7353B6"/><path d="m211 50 9 9 15-16" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+{% elif kind == 'budget' %}
+<rect x="56" y="29" width="208" height="99" rx="14" fill="white"/><path d="M78 107V82M110 107V67M142 107V48" stroke="#2C896F" stroke-width="18" stroke-linecap="round"/><circle cx="217" cy="78" r="27" fill="#D5EFE4"/><path d="M204 73h26M204 84h26" stroke="#2C896F" stroke-width="5" stroke-linecap="round"/>
+{% elif kind == 'web' %}
+<rect x="43" y="23" width="234" height="112" rx="13" fill="white"/><path d="M43 48h234" stroke="#D6E3FB" stroke-width="2"/><circle cx="58" cy="36" r="3" fill="#2c8bf6"/><circle cx="69" cy="36" r="3" fill="#92B3F2"/><circle cx="80" cy="36" r="3" fill="#C2D4F4"/><path d="m96 72-18 17 18 17m34-34 18 17-18 17m-15-41-10 48" stroke="#2c8bf6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M179 73h70M179 89h56M179 105h36" stroke="#A3BFF3" stroke-width="7" stroke-linecap="round"/>
+{% elif kind == 'story' %}
+<rect x="34" y="45" width="74" height="76" rx="10" fill="white"/><rect x="122" y="26" width="76" height="95" rx="10" fill="#EBAA76"/><rect x="212" y="45" width="74" height="76" rx="10" fill="white"/><path d="m148 49 27 24-27 23V49Z" fill="white"/><path d="M48 99h44M226 99h44" stroke="#D9B497" stroke-width="5" stroke-linecap="round"/><circle cx="71" cy="73" r="12" fill="#F3D4B9"/><path d="m234 81 14-18 14 18" stroke="#C67B41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+{% elif kind == 'robot' %}
+<rect x="72" y="14" width="176" height="128" rx="12" fill="white"/><path d="M116 14v128m44-128v128m44-128v128M72 46h176M72 78h176M72 110h176" stroke="#D7DFF4" stroke-width="2"/><path d="M94 126V94h88V30h44" stroke="#5864CB" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94" cy="126" r="9" fill="#5864CB"/><path d="m217 22 10 8-10 8" stroke="#5864CB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+{% elif kind == 'fractions' %}
+<rect x="40" y="31" width="240" height="36" rx="8" fill="white"/><rect x="40" y="89" width="240" height="36" rx="8" fill="white"/><path d="M48 31h112v36H48a8 8 0 0 1-8-8V39a8 8 0 0 1 8-8ZM48 89h112v36H48a8 8 0 0 1-8-8V97a8 8 0 0 1 8-8Z" fill="#75ABFF"/><path d="M160 31v36M100 89v36m60-36v36m60-36v36" stroke="#2c8bf6" stroke-width="3"/><path d="M148 76h24m-24 5h24" stroke="#2c8bf6" stroke-width="2"/>
+{% elif kind == 'reading' %}
+<path d="M160 39C121 23 85 25 48 35v89c37-10 73-12 112 4 39-16 75-14 112-4V35c-37-10-73-12-112 4Z" fill="white" stroke="#93B3EC" stroke-width="3"/><path d="M160 39v89M69 54c23-5 48-3 69 3m-69 15c23-5 48-3 69 3m-69 15c23-5 48-3 69 3M181 57c20-6 44-6 69-3m-69 21c20-6 44-6 69-3" stroke="#2c8bf6" stroke-width="4" stroke-linecap="round"/><path d="M221 27v48l10-8 10 8V29" fill="#F2C86C"/>
+{% elif kind == 'counting' %}
+<rect x="35" y="29" width="250" height="98" rx="15" fill="white"/><g fill="#75ABFF"><circle cx="67" cy="62" r="13"/><circle cx="113" cy="62" r="13"/><circle cx="159" cy="62" r="13"/></g><g fill="#2C896F"><circle cx="205" cy="62" r="13"/><circle cx="251" cy="62" r="13"/></g><path d="M65 97h188" stroke="#CDDEF4" stroke-width="4" stroke-linecap="round"/><path d="m135 109 14 10 27-26" stroke="#2c8bf6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+{% elif kind == 'circuit' %}
+<path d="M24 109h272" stroke="#8EAAD0" stroke-width="4" stroke-linecap="round"/><path d="M143 93v16m15-16v16" stroke="#F7C86B" stroke-width="3"/><path d="M126 70c0-17 12-27 27-23 10 2 17 11 18 22l17 5-17 5c-3 18-23 24-36 14L117 78l9-8Z" fill="#75ABFF"/><path d="M130 69c4 17 14 19 25 11" stroke="#2c8bf6" stroke-width="4" stroke-linecap="round"/><circle cx="160" cy="60" r="3" fill="#142A4A"/><path d="M67 128h56m76 0h54" stroke="#52739E" stroke-width="2" stroke-dasharray="4 5"/><circle cx="63" cy="51" r="16" fill="#284A77"/><path d="M56 51h14m-7-7v14" stroke="#9EC5FF" stroke-width="2"/><circle cx="249" cy="51" r="16" fill="#284A77"/><path d="M242 51h14" stroke="#9EC5FF" stroke-width="2"/>
+{% endif %}
+</svg></div>
