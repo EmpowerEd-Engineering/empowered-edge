@@ -70,11 +70,13 @@ Source transfer starts a fresh device. To transfer existing library uploads and 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
-On Pi/Linux, substitute `.venv/bin/python`. See [VERIFICATION.md](VERIFICATION.md) for actual results and limits. 
+On Pi/Linux, substitute `.venv/bin/python`.
 
-**Preliminary hardware testing has been conducted on the EmpowerEd Edge prototype, including thermal endurance, power delivery, and local network reliability. Hardware validation of the v0.1.0 public software release is pending.
+Automated software checks are performed through [GitHub Actions](https://github.com/EmpowerEd-Engineering/empowered-edge/actions).
 
-Preliminary technical research is publicly available through [EmpowerEd's inaugural technical research collection](https://doi.org/10.5281/zenodo.24622709).**
+Preliminary hardware testing has been conducted on the EmpowerEd Edge prototype, including thermal endurance, power delivery, and local network reliability. Hardware validation of the v0.1.0 public software release is pending.
+
+Preliminary technical research is publicly available through [EmpowerEd's inaugural technical research collection](https://doi.org/10.5281/zenodo.24622709).
 
 ## Documentation
 - [ARCHITECTURE.md](ARCHITECTURE.md): modules, security, data, tutor extension interface, localization and milestones.
