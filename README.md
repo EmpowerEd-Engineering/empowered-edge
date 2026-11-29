@@ -1,5 +1,9 @@
 # EmpowerEd Edge
-A working local educational platform for **EDGE-001**, built with Python, Flask, SQLite, HTML, CSS, and vanilla JavaScript. No cloud accounts or outside internet are needed after installation.
+EmpowerEd Edge is an open-source, offline-first educational platform developed by EmpowerEd Labs to expand access to learning in underserved and disconnected communities.
+
+Designed for low-energy computing environments, EmpowerEd Edge provides locally hosted educational resources, interactive lessons, learning tools, and educator capabilities without requiring continuous internet connectivity.
+
+Built with Python, Flask, SQLite, HTML, CSS, and vanilla JavaScript. No cloud accounts or outside internet are needed after installation.
 
 ## On this prepared computer
 Double-click **Launch EmpowerEd Edge.cmd** in this folder. See [OPEN-AND-EDIT.md](OPEN-AND-EDIT.md) for opening, testing, and making changes.
@@ -66,13 +70,29 @@ Source transfer starts a fresh device. To transfer existing library uploads and 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
-On Pi/Linux, substitute `.venv/bin/python`. See [VERIFICATION.md](VERIFICATION.md) for actual results and limits. **No Raspberry Pi hardware validation has been performed.**
+On Pi/Linux, substitute `.venv/bin/python`. See [VERIFICATION.md](VERIFICATION.md) for actual results and limits. 
+
+**Preliminary hardware testing has been conducted on the EmpowerEd Edge prototype, including thermal endurance, power delivery, and local network reliability. Hardware validation of the v0.1.0 public software release is pending.
+
+Preliminary technical research is publicly available through [EmpowerEd's inaugural technical research collection](https://doi.org/10.5281/zenodo.24622709).**
 
 ## Documentation
 - [ARCHITECTURE.md](ARCHITECTURE.md): modules, security, data, tutor extension interface, localization and milestones.
 - [BACKUP.md](BACKUP.md): backup/restore commands.
 - [deployment/README.md](deployment/README.md): Windows/Pi delivery and offline installation.
 - [RELEASE-MANIFEST.md](RELEASE-MANIFEST.md): distribution contents and exclusions.
+
+## Community and Contributions
+
+EmpowerEd Edge welcomes bug reports, feature requests, documentation improvements, and software contributions.
+
+- [Download the latest release](https://github.com/EmpowerEd-Engineering/empowered-edge/releases)
+- [Report bugs or request features](https://github.com/EmpowerEd-Engineering/empowered-edge/issues)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy and vulnerability reporting](SECURITY.md)
+
+Contributors should review the contribution guidelines before submitting pull requests.
 
 ## Licensing
 
