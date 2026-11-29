@@ -1,12 +1,35 @@
-# Contributing — preparation draft
+# Contributing to EmpowerEd Edge
 
-This repository is being prepared for a potential public release and is not accepting external contributions yet.
+Thank you for your interest in contributing to EmpowerEd Edge, an open-source educational technology project developed by EmpowerEd Labs and maintained through EmpowerEd Engineering.
 
-If publication is authorized, contributors should:
+## Contribution process
 
-1. Open an issue before substantial work.
-2. Keep changes focused, include tests for changed behavior, and preserve offline operation.
-3. Do not add content, media, code, or assets without a documented redistributable license and attribution record.
-4. Agree to the contributor licensing arrangement then adopted by the copyright owner. A Developer Certificate of Origin alone is not sufficient for a planned dual-licensing program.
+1. Open a GitHub issue to discuss substantial changes or proposed features.
+2. Fork the repository and create a dedicated branch.
+3. Implement your changes and run the applicable tests.
+4. Submit a pull request describing your changes.
+5. Address any feedback from project maintainers.
 
-Proposed future arrangement: contributors retain copyright and grant EmpowerEd a perpetual, worldwide, non-exclusive right to reproduce, modify, sublicense, and distribute their contribution under AGPL-3.0-only and alternative commercial terms. This proposal requires legal review and explicit contributor assent before use.
+## Contribution requirements
+
+- Keep changes focused, readable, and documented.
+- Include tests for new features and changed behavior.
+- Preserve offline functionality and compatibility with supported environments.
+- Ensure automated checks pass before merging.
+- Do not introduce credentials, private information, or unauthorized third-party materials.
+- Document applicable third-party licenses and attribution requirements.
+- Follow the project's Code of Conduct.
+
+## Licensing
+
+Contributors retain copyright in their original contributions and agree to license software contributions under AGPL-3.0-only. Documentation and educational content contributions must follow the applicable repository licensing requirements.
+
+Contributors must have the legal authority to submit their contributions under these terms. Any alternative commercial licensing arrangement requires a separate agreement.
+
+## Security
+
+Report security vulnerabilities through the process described in SECURITY.md rather than publicly disclosing sensitive vulnerability details.
+
+## Community
+
+We welcome constructive feedback, bug reports, documentation improvements, and contributions that advance accessible, offline-first educational technology.
